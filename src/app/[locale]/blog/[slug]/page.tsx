@@ -25,9 +25,17 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const post = getPostBySlug(slug, lang);
   if (!post) return {};
   const gradeText = post.grade ? ` [Grade: ${post.grade}]` : '';
-  // Noindex thin translated articles (non-EN, under 800 words) to avoid low-value content flag
+  // Noindex thin translated articles to avoid low-value content flag
+  // CJK languages (ja, ko, zh) use fewer whitespace-delimited tokens for the same content,
+  // so they need a lower threshold: 300 words ≈ 800 words in Latin-script languages.
+  // Arabic also tends shorter in word count due to morphology: threshold 500.
   const wordCount = post.content.split(/\s+/).length;
-  const isThinTranslation = lang !== 'en' && wordCount < 800;
+  const cjkLocales = ['ja', 'ko', 'zh'];
+  const arabicLocales = ['ar'];
+  const thinThreshold = cjkLocales.includes(lang) ? 300
+    : arabicLocales.includes(lang) ? 500
+    : 800;
+  const isThinTranslation = lang !== 'en' && wordCount < thinThreshold;
   const base = 'https://aigradelab.com';
   const langAlternates: Record<string, string> = {};
   for (const l of locales) {
