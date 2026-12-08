@@ -1,6 +1,6 @@
 ---
 title: "Meta Launches Muse AI Agent in the EU — Books Travel, Sends Emails, Makes Payments on Your Behalf"
-description: "Meta's personal AI agent Muse expanded to the EU on December 7, 2026 after its US launch in September. Powered by Muse Spark, it autonomously books flights, sends emails, fills forms, and makes purchases — with user approval at every step."
+description: "Meta Muse AI agent launches in the EU — books travel, sends emails, makes purchases autonomously. Free on iOS, Android, web and WhatsApp."
 category: "Lab Notes"
 categorySlug: "lab-notes"
 date: "2026-12-08"
@@ -79,7 +79,7 @@ readTime: "9 min read"
 <p>With Meta, OpenAI, Google, Apple, and xAI all racing to build agents, users benefit from rapid improvement. Compare AI assistants in our <a href="/en/tools">tool directory</a> to find the right fit for your workflow.</p>
 
 <h3>3. Start Small</h3>
-<p>If you're trying Muse, begin with low-stakes tasks (a simple email, a price comparison) before trusting it with bookings or purchases. Build trust gradually — the same approach we recommend for any AI tool in our <a href="/en/blog/best-ai-tools-for-productivity-2026">productivity tool reviews</a>.</p>
+<p>If you're trying Muse, begin with low-stakes tasks (a simple email, a price comparison) before trusting it with bookings or purchases. Build trust gradually — the same approach we recommend for any AI tool in our <a href="/en/tools">productivity tool reviews</a>.</p>
 
 <h2>The Business Angle</h2>
 <p>For businesses, the agent era means customers may increasingly interact through AI intermediaries rather than directly visiting websites or apps. If you run an online business, your site's SEO, structured data, and API accessibility all matter more — because Muse and its competitors will be shopping on behalf of users.</p>

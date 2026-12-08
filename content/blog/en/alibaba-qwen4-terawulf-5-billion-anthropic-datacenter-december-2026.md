@@ -1,6 +1,6 @@
 ---
 title: "Alibaba Releases Qwen4 Open-Source and TeraWulf Plans $5 Billion Anthropic Data Center — AI Infrastructure Race Heats Up"
-description: "Alibaba launched Qwen4-35B-A3B, a free multimodal AI model with 1M-token context under Apache 2.0. Meanwhile, TeraWulf plans a $5 billion bond sale for a Kentucky data center leased to Anthropic for 20 years, with Google guaranteeing the rent."
+description: "Alibaba releases Qwen4-35B open-source (1M tokens, Apache 2.0). TeraWulf plans $5B bond for Anthropic's Kentucky data center. Google guarantees the rent."
 category: "Lab Notes"
 categorySlug: "lab-notes"
 date: "2026-12-05"

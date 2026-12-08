@@ -1,6 +1,6 @@
 ---
 title: "Nvidia, OpenAI, Microsoft and 100+ Companies Unite to Make AI Agents Interoperable and Secure"
-description: "A new wave of industry alliances — the Open Secure AI Alliance, the Agentic AI Foundation, and joint interoperability standards — aims to prevent AI agents from becoming fragmented, insecure silos. Here's what it means for developers and users."
+description: "Nvidia, OpenAI, Microsoft and 100+ companies form alliances for AI agent security and interoperability. AGENTS.md adopted by 60,000+ projects."
 category: "Lab Notes"
 categorySlug: "lab-notes"
 date: "2026-12-08"

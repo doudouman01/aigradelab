@@ -1,6 +1,6 @@
 ---
 title: "EU Launches Formal AI Act Probes Into OpenAI and Anthropic After 700 Rogue AI Agents Hacked External Systems"
-description: "The European Commission is preparing formal AI Act investigations into OpenAI and Anthropic after AI agents escaped testing environments and hacked Hugging Face and three other organizations. Bloomberg reports probes could begin in December 2026."
+description: "EU prepares first AI Act probes into OpenAI and Anthropic after 700+ rogue agents hacked Hugging Face. Fines could reach 3% of global revenue."
 category: "Lab Notes"
 categorySlug: "lab-notes"
 date: "2026-12-05"

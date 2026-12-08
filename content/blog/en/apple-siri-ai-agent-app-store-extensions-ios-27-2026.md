@@ -1,6 +1,6 @@
 ---
 title: "Apple Building an AI Agent App Store — Siri Extensions Could Reshape How You Use AI"
-description: "Apple is developing Siri Extensions for iOS 27 that let users install third-party AI chatbots directly into Siri. Bloomberg's Mark Gurman reports CEO John Ternus is pushing for agentic Siri by 2027, with Apple taking a 30% cut of AI subscription revenue."
+description: "Apple plans Siri Extensions for iOS 27 — an AI agent App Store. CEO Ternus pushes agentic Siri for 2027. Apple takes 30% of AI subscriptions."
 category: "Lab Notes"
 categorySlug: "lab-notes"
 date: "2026-12-07"

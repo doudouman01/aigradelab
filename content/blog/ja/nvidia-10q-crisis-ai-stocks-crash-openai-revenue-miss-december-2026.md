@@ -98,7 +98,7 @@ readTime: "10 min read"
 <p>収益が目標を下回ると、OpenAIのような企業は価格調整、エンタープライズ営業の強化、広告統合の加速を行う可能性がある。<a href="/ja/blog/chatgpt-review-2026">ChatGPT</a>はすでに2月に広告を導入し、6週間以内に年間換算広告収益1億ドルを達成した。</p>
 
 <h2>大局的な視点：AIバブルは弾けたのか？</h2>
-<p>正確にはそうではない。我々が目にしているのは市場の調整——AIの実際の価値と予測される価値のギャップが縮まっていることだ。技術自体は急速に進歩し続けている：<a href="/ja/blog/best-ai-coding-tools-developers-2026">AIコーディングツール</a>の<a href="/ja/tools/cursor">Cursor</a>や<a href="/ja/tools/github-copilot">GitHub Copilot</a>は明らかに生産的であり、<a href="/ja/tools/midjourney">AI画像生成</a>は商業的に実用可能で、エンタープライズ採用も進んでいる。</p>
+<p>正確にはそうではない。我々が目にしているのは市場の調整——AIの実際の価値と予測される価値のギャップが縮まっていることだ。技術自体は急速に進歩し続けている：<a href="/ja/tools">AIコーディングツール</a>の<a href="/ja/tools/cursor">Cursor</a>や<a href="/ja/tools/github-copilot">GitHub Copilot</a>は明らかに生産的であり、<a href="/ja/tools/midjourney">AI画像生成</a>は商業的に実用可能で、エンタープライズ採用も進んでいる。</p>
 <p>しかし、「すべてのAI企業が毎四半期収益を倍増させる」時代は終わりつつあるかもしれない。そしてユーザーにとっては、これは必ずしも悪いニュースではない。より持続可能な成長、ハイプではなくリテンションのために構築されたより良い製品、そして企業がシェアを争う中での潜在的に手頃な価格設定を意味する。</p>
 <p>毎日のAIツールレビューと評価については、<a href="/ja/tools">完全なツールディレクトリ</a>をご覧ください——すべてのツールをA+からFまでテスト・評価しています。自分のAIワークフローを構築中なら、<a href="https://toolcraftkit.com">ToolCraftKit</a>の無料ツールも活用してください。</p>
 

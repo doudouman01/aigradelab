@@ -1,6 +1,6 @@
 ---
 title: "YouTube Cuts AI Music From Subscription Payouts and Launches Voice Likeness Detection"
-description: "YouTube announced on December 4 that fully AI-generated music tracks will be excluded from subscription payouts. The platform also launched voice likeness detection to protect artists from AI voice clones, with Daddy Yankee among the first artists to endorse the system."
+description: "YouTube excludes fully AI-generated music from subscription payouts and launches voice likeness detection. AI-assisted tracks remain eligible."
 category: "Lab Notes"
 categorySlug: "lab-notes"
 date: "2026-12-07"

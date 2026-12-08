@@ -1,6 +1,6 @@
 ---
 title: "MI6 Chief Warns of 'Catastrophic' AI Risks and Imminent Recursive Self-Improvement"
-description: "MI6 head Blaise Metreweli warned at the Doha Forum of 'potentially catastrophic risks' from AI, including chemical and biological weapons development, attacks on critical infrastructure, and recursive self-improvement that could surge beyond human control."
+description: "MI6 chief Metreweli warns of 'catastrophic' AI risks at Doha Forum — recursive self-improvement is 'imminent,' calls for crisis hotlines with China."
 category: "Lab Notes"
 categorySlug: "lab-notes"
 date: "2026-12-08"

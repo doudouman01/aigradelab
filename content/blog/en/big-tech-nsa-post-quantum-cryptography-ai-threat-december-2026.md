@@ -1,6 +1,6 @@
 ---
 title: "8 Tech Giants Issue Urgent Encryption Warning After AI Discovers Cryptography Flaws"
-description: "OpenAI, Anthropic, Apple, Google, Microsoft, Amazon, Cloudflare and Oracle published a joint statement urging immediate migration to post-quantum cryptography after AI models found mathematical weaknesses in current encryption systems protecting the internet."
+description: "Eight tech giants urge immediate post-quantum encryption migration after AI models found flaws in current cryptography. NSA confirms the threat."
 category: "Lab Notes"
 categorySlug: "lab-notes"
 date: "2026-12-07"

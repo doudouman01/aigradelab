@@ -1,6 +1,6 @@
 ---
 title: "Nvidia Delays SEC Filing, AI Stocks Crash After OpenAI Revenue Miss — What Happened"
-description: "Nvidia's delayed 10-Q filing amid the Jensen Huang investigation and OpenAI's $20 billion revenue shortfall triggered the worst AI stock sell-off since April 2026. Nasdaq fell 2.37%, Nvidia dropped 8%, and CoreWeave plunged 12%."
+description: "Nvidia delays its 10-Q amid the Jensen Huang probe. OpenAI misses revenue by $20B. Nasdaq falls 2.37%, Nvidia drops 8%. Full breakdown."
 category: "Lab Notes"
 categorySlug: "lab-notes"
 date: "2026-12-05"
@@ -98,7 +98,7 @@ readTime: "10 min read"
 <p>When revenue falls below targets, companies like OpenAI may adjust pricing, push harder on enterprise sales, or accelerate advertising integration. <a href="/en/blog/chatgpt-review-2026">ChatGPT</a> already launched ads in February, crossing $100 million in annualized ad revenue within six weeks.</p>
 
 <h2>The Bigger Picture: Is the AI Bubble Popping?</h2>
-<p>Not exactly. What we're seeing is a market correction — the gap between AI's real value and AI's projected value narrowing. The technology itself continues to advance rapidly: <a href="/en/blog/best-ai-coding-tools-developers-2026">AI coding tools</a> like <a href="/en/tools/cursor">Cursor</a> and <a href="/en/tools/github-copilot">GitHub Copilot</a> are demonstrably productive, <a href="/en/tools/midjourney">AI image generators</a> are commercially viable, and enterprise adoption is real.</p>
+<p>Not exactly. What we're seeing is a market correction — the gap between AI's real value and AI's projected value narrowing. The technology itself continues to advance rapidly: <a href="/en/tools">AI coding tools</a> like <a href="/en/tools/cursor">Cursor</a> and <a href="/en/tools/github-copilot">GitHub Copilot</a> are demonstrably productive, <a href="/en/tools/midjourney">AI image generators</a> are commercially viable, and enterprise adoption is real.</p>
 <p>But the era of "every AI company doubles revenue every quarter" may be ending. And for users, that's not necessarily bad news. It means more sustainable growth, better products built for retention rather than hype, and potentially more affordable pricing as companies fight for market share.</p>
 <p>For daily AI tool reviews and grades, explore our <a href="/en/tools">complete tool directory</a> — every tool tested and graded from A+ to F. And if you're building your own AI-powered workflows, check out the free tools at <a href="https://toolcraftkit.com">ToolCraftKit</a> for calculators, converters, and productivity utilities.</p>
 
