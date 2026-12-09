@@ -93,6 +93,11 @@ readTime: "9 min read"
 </ul>
 <p>Blader door onze volledige <a href="/nl/tools">AI-tooldirectory</a> voor 94 tools beoordeeld van A+ tot F. Voor gratis productiviteitstools, bezoek <a href="https://toolcraftkit.com">ToolCraftKit</a>.</p>
 
+<h2>Wat dit betekent voor Nederland</h2>
+<p>Nederland heeft een verrassend grote AI-markt. Uit het onderzoeksrapport 'Snapshot AI-markt Nederland 2026', gepubliceerd op 7 december, blijkt dat <strong>ongeveer 850.000 Nederlandse organisaties</strong> inmiddels kunstmatige intelligentie gebruiken — veel meer dan eerder gedacht. De Autoriteit Persoonsgegevens waarschuwt dat "we nog maar het topje van de ijsberg in kaart hebben."</p>
+<p>Het kabinet bereidt besluitvorming voor over een <strong>Nederlands AI-veiligheidsinstituut</strong>, waarover in december 2026 een adviesrapport aan de Tweede Kamer wordt aangeboden. Met een investering van €500 miljoen in het NADI en €3,3 miljard in de Nationale Investeringsinstelling kiest Nederland voor een actieve rol in de AI-regulering — precies het soort aanpak dat Brad Smith bepleit.</p>
+<p>Ontdek onze <a href="/nl/tools">onafhankelijk beoordeelde AI-toolcatalogus</a>. Gratis productiviteitstools vindt u op <a href="https://toolcraftkit.com">ToolCraftKit</a>.</p>
+
 <h2>Belangrijkste conclusies</h2>
 <ul>
   <li>Microsoft-president <strong>Brad Smith</strong> verklaarde dat de mensheid <strong>"de controle verloren heeft"</strong> over AI</li>

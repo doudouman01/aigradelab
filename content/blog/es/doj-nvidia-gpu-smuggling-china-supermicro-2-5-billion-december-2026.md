@@ -87,6 +87,11 @@ readTime: "9 min read"
 </ul>
 <p>Explora nuestro <a href="/es/tools">directorio completo</a> o visita <a href="https://toolcraftkit.com">ToolCraftKit</a> para utilidades gratuitas de productividad.</p>
 
+<h2>Qué significa para América Latina</h2>
+<p>La guerra de chips entre EE.UU. y China tiene consecuencias directas para Latinoamérica. En la XXX Cumbre Iberoamericana, los países miembros lanzaron la <strong>Alianza Iberoamericana de Inteligencia Artificial</strong>, una iniciativa para desarrollar tecnología IA adaptada a las necesidades de la región y reducir la dependencia de las grandes potencias tecnológicas. La alianza contempla cooperación en tres áreas clave: intercambio seguro de datos, desarrollo de modelos de IA y acceso compartido a capacidad de procesamiento.</p>
+<p>Chile y México se posicionan como <strong>líderes en adopción de IA en Latinoamérica</strong>, según un análisis de MobileTime. Sin embargo, la región sigue dependiendo de hardware fabricado en EE.UU. — hardware que, como muestra este caso, se ha convertido en un arma geopolítica. República Dominicana ha propuesto albergar un centro iberoamericano de inteligencia artificial, aunque aún no existe una decisión sobre su posible sede.</p>
+<p>Consulta nuestro <a href="/es/tools">directorio de herramientas IA con calificaciones independientes</a>. Para herramientas gratuitas de productividad, visita <a href="https://toolcraftkit.com">ToolCraftKit</a>.</p>
+
 <h2>Puntos clave</h2>
 <ul>
   <li>El DOJ acusó a <strong>3 empleados de Supermicro</strong> por una red de contrabando de <strong>2.500 millones de dólares</strong> de GPUs Nvidia hacia China</li>

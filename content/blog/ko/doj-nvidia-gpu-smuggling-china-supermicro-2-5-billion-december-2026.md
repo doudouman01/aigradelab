@@ -95,6 +95,11 @@ readTime: "9 min read"
 </ul>
 <p><a href="/ko/tools">AI 도구 디렉토리</a>에서 A+부터 F까지 등급이 매겨진 94개 도구를 확인하세요. 무료 AI 및 생산성 도구는 <a href="https://toolcraftkit.com">ToolCraftKit</a>을 방문하세요.</p>
 
+<h2>한국에 미치는 영향</h2>
+<p>이번 GPU 밀수 사건은 한국 AI 산업에도 직접적인 영향을 미칩니다. 12월 9~10일 서울에서 열린 <strong>엔비디아 AI 데이 서울 2026</strong>에서는 로브로스가 자체 휴머노이드 AI 개발 로드맵을 발표했으며, 같은 날 <strong>OpenAI가 한국에 첫 ChatGPT 팝업 스토어</strong>를 오픈했습니다. 한국은 보스턴컨설팅그룹(BCG)의 'AI 성숙도 매트릭스 2026'에서 <strong>최상위 'AI 선도국' 그룹에 처음 진입</strong>했습니다.</p>
+<p>이재명 대통령은 소프트뱅크 손정의 회장과 만나 <strong>'AI 기본사회' 실현</strong> 의지를 밝혔으며, 과학기술정보통신부는 4개 부처 합동으로 국방·산업 AI 혁신 협약을 체결했습니다. 미국의 GPU 수출 규제 강화는 삼성전자와 SK하이닉스 등 한국 반도체 기업에게 기회이자 도전이 될 전망입니다.</p>
+<p><a href="/ko/tools">독립 평가 AI 도구 디렉토리</a>를 확인하세요. 무료 생산성 도구는 <a href="https://toolcraftkit.com">ToolCraftKit</a>에서 이용하실 수 있습니다.</p>
+
 <h2>핵심 요약</h2>
 <ul>
   <li>DOJ가 <strong>Supermicro 직원 3명</strong>을 <strong>25억 달러 Nvidia GPU</strong> 중국 밀수 혐의로 기소</li>

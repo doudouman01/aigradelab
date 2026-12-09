@@ -72,6 +72,11 @@ readTime: "9 min read"
 </ul>
 <p>Esplora il nostro <a href="/it/tools">catalogo completo di strumenti IA</a>. Per utilità gratuite di produttività, visita <a href="https://toolcraftkit.com">ToolCraftKit</a>.</p>
 
+<h2>Cosa significa per l'Italia</h2>
+<p>L'Italia si trova in una posizione particolare nel dibattito sulla sicurezza dell'IA. Secondo i dati Eurostat 2026, solo il <strong>19,9% degli italiani</strong> tra i 16 e i 74 anni ha utilizzato strumenti di IA generativa — il dato più basso dell'UE, contro il 47-48% di Danimarca ed Estonia. Mentre Brad Smith chiede regole più severe, l'Italia deve ancora colmare il divario nell'adozione.</p>
+<p>Sul fronte regolatorio, l'Italia sta implementando il proprio <strong>decreto di recepimento dell'AI Act europeo</strong>, con la creazione di uno Spazio di sperimentazione (sandbox) gestito da AgID e ACN. La Banca d'Italia ha pubblicato un rapporto dedicato all'impatto dell'IA sulla produttività, confermando che l'adozione nelle imprese italiane è in crescita ma resta significativamente inferiore alla media europea.</p>
+<p>Scopri il nostro <a href="/it/tools">catalogo di strumenti IA con valutazioni indipendenti</a>. Per strumenti gratuiti di produttività, visita <a href="https://toolcraftkit.com">ToolCraftKit</a>.</p>
+
 <h2>Punti chiave</h2>
 <ul>
   <li>Il presidente di Microsoft <strong>Brad Smith chiede leggi vincolanti sulla sicurezza dell'IA entro metà 2027</strong></li>

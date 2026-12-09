@@ -95,6 +95,11 @@ readTime: "9 min read"
 </ul>
 <p><a href="/ja/tools">AIツールディレクトリ</a>で、A+からFまで評価された94のツールをご覧ください。無料のAI・生産性ツールについては、<a href="https://toolcraftkit.com">ToolCraftKit</a>をご覧ください。</p>
 
+<h2>日本への影響</h2>
+<p>米中チップ戦争が激化する中、日本の技術革新も加速しています。12月7日、<strong>NTTと東芝</strong>が光通信技術「IOWN APN」とクラウド型PLCを組み合わせ、<strong>900km離れた工場の制御を商用品質で確認</strong>したと発表しました。これは、AIインフラが国際的な規制や輸出管理の影響を受ける中で、日本が独自の技術基盤を強化している証拠です。</p>
+<p>また、ファミリーマートが<strong>AIロボットの本格導入</strong>を開始し、飲料補充の作業時間を約7割削減。日本政府は2026年度から5年間で<strong>1兆円規模</strong>の国産AI開発支援を発表しており、米国の輸出規制強化は日本の半導体・AI産業にとって追い風にもリスクにもなり得ます。</p>
+<p><a href="/ja/tools">独自評価付きAIツールディレクトリ</a>をご覧ください。無料の生産性向上ツールは<a href="https://toolcraftkit.com">ToolCraftKit</a>で。</p>
+
 <h2>主なポイント</h2>
 <ul>
   <li>DOJが<strong>Supermicro従業員3名</strong>を<strong>25億ドルのNvidia GPU</strong>の中国密輸で起訴</li>

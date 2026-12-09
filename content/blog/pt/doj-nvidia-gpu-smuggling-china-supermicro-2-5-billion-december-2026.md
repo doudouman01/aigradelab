@@ -82,6 +82,11 @@ readTime: "9 min read"
 </ul>
 <p>Explore nosso <a href="/pt/tools">diretório completo</a> ou visite <a href="https://toolcraftkit.com">ToolCraftKit</a> para utilitários gratuitos de produtividade.</p>
 
+<h2>O que isso significa para o Brasil e Portugal</h2>
+<p>Enquanto EE.UU. e China travam uma guerra por chips de IA, o Brasil deu um passo histórico rumo à <strong>soberania tecnológica em IA</strong>. Nesta quarta-feira, 9 de dezembro de 2026, o Brasil lançou o <strong>"Soberania"</strong> — o primeiro modelo de inteligência artificial desenvolvido e 100% treinado em português. O projeto foi apresentado durante o Encontro Nacional de IA Soberana no Brasil e reúne o Ministério da Ciência e Tecnologia, o Governo do Piauí, a Telebras e a Universidade Federal do Piauí.</p>
+<p>Portugal também avança com sua <strong>Agenda Nacional de Inteligência Artificial 2026-2030</strong> (ANIA), aprovada pelo Conselho de Ministros, que visa posicionar o país como referência europeia em IA responsável. Os dois países lusófonos firmaram um acordo para desenvolver IA generativa 100% em português — uma iniciativa que ganha ainda mais relevância num cenário onde o acesso a hardware avançado de IA está cada vez mais controlado.</p>
+<p>Consulte nosso <a href="/pt/tools">diretório de ferramentas de IA com avaliações independentes</a>. Para ferramentas gratuitas de produtividade, visite <a href="https://toolcraftkit.com">ToolCraftKit</a>. Para autores independentes, explore o <a href="https://indiepress.gumroad.com">IndiePress Toolkit</a>.</p>
+
 <h2>Pontos-chave</h2>
 <ul>
   <li>O DOJ acusou <strong>3 funcionários da Supermicro</strong> por uma rede de contrabando de <strong>2,5 bilhões de dólares</strong> de GPUs Nvidia para a China</li>
