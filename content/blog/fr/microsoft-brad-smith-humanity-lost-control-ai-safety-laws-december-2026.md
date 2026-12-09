@@ -40,7 +40,7 @@ readTime: "9 min read"
 <p><strong>Anthropic</strong>, créateur de <a href="/fr/tools/claude">Claude</a>, a généralement soutenu la surveillance réglementaire et a récemment <a href="/fr/blog/anthropic-delays-next-model-safety-pause-december-2026">mis en pause l'entraînement de son prochain modèle</a> pour résoudre des préoccupations de sécurité. <strong>OpenAI</strong>, le partenaire le plus proche de Microsoft, a envoyé des signaux plus mitigés sur la réglementation.</p>
 
 <h3>Scepticisme de la communauté</h3>
-<p>Les critiques soulignent une contradiction apparente : Microsoft investit des dizaines de milliards dans l'IA tout en disant que l'humanité en a perdu le contrôle. D'autres notent que la réglementation tend à avantager les acteurs établis qui peuvent supporter les coûts de conformité — potentiellement au détriment de concurrents open-source comme <a href="/fr/tools/meta-ai">Meta AI</a> et de plus petites startups.</p>
+<p>Les critiques soulignent une contradiction apparente : Microsoft investit des dizaines de milliards dans l'IA tout en disant que l'humanité en a perdu le contrôle. D'autres notent que la réglementation tend à avantager les acteurs établis qui peuvent supporter les coûts de conformité — potentiellement au détriment de concurrents open-source comme <a href="/fr/tools">Meta AI</a> et de plus petites startups.</p>
 
 <h2>Comment la réglementation IA vous affecte</h2>
 <p>Pour les utilisateurs d'outils IA — développeurs, créateurs de contenu, propriétaires d'entreprises — l'élan réglementaire signifie :</p>
@@ -79,7 +79,7 @@ readTime: "9 min read"
 <p>Restez informé des derniers développements en IA avec ces outils :</p>
 <ul>
   <li><a href="/fr/tools/perplexity">Perplexity</a> — Recherche IA pour suivre les actualités en temps réel</li>
-  <li><a href="/fr/tools/feedly">Feedly</a> — Agrégation de contenu alimentée par l'IA</li>
+  <li><a href="/fr/tools">Feedly</a> — Agrégation de contenu alimentée par l'IA</li>
   <li><a href="/fr/tools/chatgpt">ChatGPT</a> — Recherche et analyse avec GPT-4</li>
   <li><a href="/fr/tools/claude">Claude</a> — Analyse approfondie avec Claude d'Anthropic</li>
 </ul>

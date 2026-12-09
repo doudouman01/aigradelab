@@ -38,7 +38,7 @@ readTime: "9 min read"
 <p><strong>Anthropic</strong>, creatore di <a href="/it/tools/claude">Claude</a>, ha generalmente supportato la supervisione regolatoria e recentemente ha <a href="/it/blog/anthropic-delays-next-model-safety-pause-december-2026">messo in pausa l'addestramento del suo prossimo modello</a> per affrontare problemi di sicurezza.</p>
 
 <h3>Scetticismo della comunità</h3>
-<p>I critici evidenziano una contraddizione apparente: Microsoft investe decine di miliardi nell'IA dicendo al contempo che l'umanità ne ha perso il controllo. Altri notano che la regolamentazione tende a favorire gli attori consolidati — potenzialmente a danno di concorrenti open-source come <a href="/it/tools/meta-ai">Meta AI</a>.</p>
+<p>I critici evidenziano una contraddizione apparente: Microsoft investe decine di miliardi nell'IA dicendo al contempo che l'umanità ne ha perso il controllo. Altri notano che la regolamentazione tende a favorire gli attori consolidati — potenzialmente a danno di concorrenti open-source come <a href="/it/tools">Meta AI</a>.</p>
 
 <h2>Come la regolamentazione IA ti riguarda</h2>
 <ul>
@@ -66,7 +66,7 @@ readTime: "9 min read"
 <h2>Strumenti per seguire gli sviluppi IA</h2>
 <ul>
   <li><a href="/it/tools/perplexity">Perplexity</a> — Ricerca IA per notizie in tempo reale</li>
-  <li><a href="/it/tools/feedly">Feedly</a> — Aggregazione contenuti con IA</li>
+  <li><a href="/it/tools">Feedly</a> — Aggregazione contenuti con IA</li>
   <li><a href="/it/tools/chatgpt">ChatGPT</a> — Ricerca e analisi con GPT-4</li>
   <li><a href="/it/tools/claude">Claude</a> — Analisi approfondita con Claude di Anthropic</li>
 </ul>

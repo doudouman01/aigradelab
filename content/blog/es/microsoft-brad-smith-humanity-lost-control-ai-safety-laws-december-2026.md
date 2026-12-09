@@ -40,7 +40,7 @@ readTime: "9 min read"
 <p><strong>Anthropic</strong>, creador de <a href="/es/tools/claude">Claude</a>, ha apoyado generalmente la supervisión regulatoria y recientemente <a href="/es/blog/anthropic-delays-next-model-safety-pause-december-2026">pausó el entrenamiento de su próximo modelo</a> para abordar preocupaciones de seguridad. <strong>OpenAI</strong>, el socio más cercano de Microsoft, ha enviado señales más mixtas sobre la regulación.</p>
 
 <h3>Escepticismo de la comunidad</h3>
-<p>Los críticos señalan una contradicción aparente: Microsoft invierte decenas de miles de millones en IA mientras dice que la humanidad ha perdido el control. Otros notan que la regulación tiende a favorecer a los actores establecidos que pueden soportar los costos de cumplimiento — potencialmente en detrimento de competidores open-source como <a href="/es/tools/meta-ai">Meta AI</a> y startups más pequeñas.</p>
+<p>Los críticos señalan una contradicción aparente: Microsoft invierte decenas de miles de millones en IA mientras dice que la humanidad ha perdido el control. Otros notan que la regulación tiende a favorecer a los actores establecidos que pueden soportar los costos de cumplimiento — potencialmente en detrimento de competidores open-source como <a href="/es/tools">Meta AI</a> y startups más pequeñas.</p>
 
 <h2>Cómo te afecta la regulación de la IA</h2>
 <p>Para los usuarios de herramientas de IA — desarrolladores, creadores de contenido, propietarios de negocios — el impulso regulatorio significa:</p>
@@ -78,7 +78,7 @@ readTime: "9 min read"
 <h2>Herramientas para seguir desarrollos en IA</h2>
 <ul>
   <li><a href="/es/tools/perplexity">Perplexity</a> — Búsqueda con IA para seguir noticias en tiempo real</li>
-  <li><a href="/es/tools/feedly">Feedly</a> — Agregación de contenido impulsada por IA</li>
+  <li><a href="/es/tools">Feedly</a> — Agregación de contenido impulsada por IA</li>
   <li><a href="/es/tools/chatgpt">ChatGPT</a> — Búsqueda y análisis con GPT-4</li>
   <li><a href="/es/tools/claude">Claude</a> — Análisis profundo con Claude de Anthropic</li>
 </ul>

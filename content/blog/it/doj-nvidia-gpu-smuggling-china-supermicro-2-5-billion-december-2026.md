@@ -76,7 +76,7 @@ readTime: "9 min read"
 <h2>Strumenti IA per seguire le notizie tech</h2>
 <ul>
   <li><a href="/it/tools/perplexity">Perplexity</a> — Ricerca IA con fonti in tempo reale</li>
-  <li><a href="/it/tools/feedly">Feedly</a> — Monitoraggio tech con IA</li>
+  <li><a href="/it/tools">Feedly</a> — Monitoraggio tech con IA</li>
   <li><a href="/it/tools/chatgpt">ChatGPT</a> — Analisi e riassunto notizie</li>
   <li><a href="/it/tools/claude">Claude</a> — Analisi approfondita di Anthropic</li>
 </ul>

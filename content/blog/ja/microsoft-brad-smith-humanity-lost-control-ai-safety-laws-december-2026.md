@@ -43,7 +43,7 @@ readTime: "9 min read"
 <p>AIツールは政府がポリシーを策定できるよりも速く展開されています。<a href="/ja/tools/chatgpt">ChatGPT</a>は2ヶ月で1億ユーザーに達しました。議会での議論を行う時間の中で、複数世代のAIモデルがリリースされています。</p>
 
 <h3>3. 自律エージェント</h3>
-<p>最新世代のAIツールはシンプルなチャットボットではありません——アクションを実行できる<strong>自律エージェント</strong>です。<a href="/ja/tools/devin">Devin</a>はコードベース全体を構築でき、<a href="/ja/tools/auto-gpt">AutoGPT</a>は独立してタスクを実行でき、<strong>MetaのMuseエージェント</strong>はユーザーに代わって<a href="/ja/blog/meta-muse-ai-agent-eu-launch-travel-booking-payments-2026">旅行の予約や支払い処理</a>が可能です。</p>
+<p>最新世代のAIツールはシンプルなチャットボットではありません——アクションを実行できる<strong>自律エージェント</strong>です。<a href="/ja/tools">Devin</a>はコードベース全体を構築でき、<a href="/ja/tools">AutoGPT</a>は独立してタスクを実行でき、<strong>MetaのMuseエージェント</strong>はユーザーに代わって<a href="/ja/blog/meta-muse-ai-agent-eu-launch-travel-booking-payments-2026">旅行の予約や支払い処理</a>が可能です。</p>
 
 <h2>賛同者と反対者</h2>
 

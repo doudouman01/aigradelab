@@ -46,7 +46,7 @@ readTime: "9 min read"
 <p>AI-tools worden sneller geïmplementeerd dan overheden beleid kunnen schrijven. <a href="/nl/tools/chatgpt">ChatGPT</a> bereikte 100 miljoen gebruikers in twee maanden. In de tijd die nodig is om een parlementair debat te houden, zijn er meerdere generaties AI-modellen uitgebracht.</p>
 
 <h3>3. Autonome agenten</h3>
-<p>De nieuwste generatie AI-tools zijn geen eenvoudige chatbots — het zijn <strong>autonome agenten</strong> die actie kunnen ondernemen. <a href="/nl/tools/devin">Devin</a> kan hele codebases bouwen, <a href="/nl/tools/auto-gpt">AutoGPT</a> kan onafhankelijk taken uitvoeren, en <strong>Meta's Muse-agent</strong> kan <a href="/nl/blog/meta-muse-ai-agent-eu-launch-travel-booking-payments-2026">reizen boeken en betalingen verwerken</a> namens gebruikers.</p>
+<p>De nieuwste generatie AI-tools zijn geen eenvoudige chatbots — het zijn <strong>autonome agenten</strong> die actie kunnen ondernemen. <a href="/nl/tools">Devin</a> kan hele codebases bouwen, <a href="/nl/tools">AutoGPT</a> kan onafhankelijk taken uitvoeren, en <strong>Meta's Muse-agent</strong> kan <a href="/nl/blog/meta-muse-ai-agent-eu-launch-travel-booking-payments-2026">reizen boeken en betalingen verwerken</a> namens gebruikers.</p>
 
 <h2>Wie het eens is — en wie niet</h2>
 

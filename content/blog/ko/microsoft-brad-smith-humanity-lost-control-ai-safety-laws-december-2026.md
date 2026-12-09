@@ -43,7 +43,7 @@ readTime: "9 min read"
 <p>AI 도구는 정부가 정책을 작성할 수 있는 것보다 더 빠르게 배포되고 있습니다. <a href="/ko/tools/chatgpt">ChatGPT</a>는 2개월 만에 1억 명의 사용자에 도달했습니다. 의회 토론을 하는 데 걸리는 시간 동안 여러 세대의 AI 모델이 출시되었습니다.</p>
 
 <h3>3. 자율 에이전트</h3>
-<p>최신 세대의 AI 도구는 단순한 챗봇이 아닙니다—행동을 취할 수 있는 <strong>자율 에이전트</strong>입니다. <a href="/ko/tools/devin">Devin</a>은 전체 코드베이스를 구축할 수 있고, <a href="/ko/tools/auto-gpt">AutoGPT</a>는 독립적으로 작업을 실행할 수 있으며, <strong>Meta의 Muse 에이전트</strong>는 사용자를 대신하여 <a href="/ko/blog/meta-muse-ai-agent-eu-launch-travel-booking-payments-2026">여행을 예약하고 결제를 처리</a>할 수 있습니다.</p>
+<p>최신 세대의 AI 도구는 단순한 챗봇이 아닙니다—행동을 취할 수 있는 <strong>자율 에이전트</strong>입니다. <a href="/ko/tools">Devin</a>은 전체 코드베이스를 구축할 수 있고, <a href="/ko/tools">AutoGPT</a>는 독립적으로 작업을 실행할 수 있으며, <strong>Meta의 Muse 에이전트</strong>는 사용자를 대신하여 <a href="/ko/blog/meta-muse-ai-agent-eu-launch-travel-booking-payments-2026">여행을 예약하고 결제를 처리</a>할 수 있습니다.</p>
 
 <h2>동의하는 사람과 동의하지 않는 사람</h2>
 

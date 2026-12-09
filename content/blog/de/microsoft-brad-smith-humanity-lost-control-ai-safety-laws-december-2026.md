@@ -38,7 +38,7 @@ readTime: "9 min read"
 <p>Smiths Essay hat <strong>gemischte Unterstützung</strong> von anderen Tech-Führungskräften erhalten. <strong>Anthropic</strong>, Schöpfer von <a href="/de/tools/claude">Claude</a>, hat die regulatorische Aufsicht generell unterstützt und kürzlich <a href="/de/blog/anthropic-delays-next-model-safety-pause-december-2026">das Training seines nächsten Modells pausiert</a>, um Sicherheitsbedenken zu addressieren.</p>
 
 <h3>Skeptizismus der Gemeinschaft</h3>
-<p>Kritiker weisen auf einen scheinbaren Widerspruch hin: Microsoft investiert Dutzende Milliarden in KI und sagt gleichzeitig, die Menschheit habe die Kontrolle verloren. Andere bemerken, dass Regulierung etablierte Akteure begünstigt, die Compliance-Kosten tragen können — potenziell zum Nachteil von Open-Source-Wettbewerbern wie <a href="/de/tools/meta-ai">Meta AI</a> und kleineren Startups.</p>
+<p>Kritiker weisen auf einen scheinbaren Widerspruch hin: Microsoft investiert Dutzende Milliarden in KI und sagt gleichzeitig, die Menschheit habe die Kontrolle verloren. Andere bemerken, dass Regulierung etablierte Akteure begünstigt, die Compliance-Kosten tragen können — potenziell zum Nachteil von Open-Source-Wettbewerbern wie <a href="/de/tools">Meta AI</a> und kleineren Startups.</p>
 
 <h2>Wie KI-Regulierung Sie betrifft</h2>
 <p>Für Nutzer von KI-Werkzeugen — Entwickler, Content-Ersteller, Geschäftsinhaber — bedeutet der regulatorische Impuls:</p>
@@ -67,7 +67,7 @@ readTime: "9 min read"
 <h2>Werkzeuge zur Verfolgung von KI-Entwicklungen</h2>
 <ul>
   <li><a href="/de/tools/perplexity">Perplexity</a> — KI-Suche für Echtzeit-Nachrichten</li>
-  <li><a href="/de/tools/feedly">Feedly</a> — KI-gestützte Inhaltsaggregation</li>
+  <li><a href="/de/tools">Feedly</a> — KI-gestützte Inhaltsaggregation</li>
   <li><a href="/de/tools/chatgpt">ChatGPT</a> — Suche und Analyse mit GPT-4</li>
   <li><a href="/de/tools/claude">Claude</a> — Tiefgehende Analyse mit Anthropics Claude</li>
 </ul>

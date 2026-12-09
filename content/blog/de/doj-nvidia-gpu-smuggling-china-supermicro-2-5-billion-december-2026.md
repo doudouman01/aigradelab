@@ -80,7 +80,7 @@ readTime: "9 min read"
 <h2>KI-Werkzeuge für Tech-Nachrichten</h2>
 <ul>
   <li><a href="/de/tools/perplexity">Perplexity</a> — KI-Suche mit Echtzeit-Quellen</li>
-  <li><a href="/de/tools/feedly">Feedly</a> — KI-gestütztes Tech-Monitoring</li>
+  <li><a href="/de/tools">Feedly</a> — KI-gestütztes Tech-Monitoring</li>
   <li><a href="/de/tools/chatgpt">ChatGPT</a> — Nachrichtenanalyse und -zusammenfassung</li>
   <li><a href="/de/tools/claude">Claude</a> — Tiefgehende Analyse von Anthropic</li>
 </ul>
