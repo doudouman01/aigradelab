@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const { locale } = await params;
   const lang = isValidLocale(locale) ? locale : defaultLocale;
   const t = getTranslations(lang);
-  const base = 'https://aigradelab.com';
+  const base = 'https://www.aigradelab.com';
   // hreflang alternates for the homepage only — per-page alternates are set in each page's generateMetadata
   const homeAlternates: Record<string, string> = {};
   for (const l of locales) {
@@ -60,10 +60,7 @@ export default async function LocaleLayout({ children, params }: Props) {
           crossOrigin="anonymous"
           strategy="afterInteractive"
         />
-        {locales.map((l) => (
-          <link key={l} rel="alternate" hrefLang={l} href={`https://aigradelab.com/${l}`} />
-        ))}
-        <link rel="alternate" hrefLang="x-default" href="https://aigradelab.com/en" />
+        {/* hreflang: set per page via generateMetadata (alternates.languages); no global links here */}
       </head>
       <body>
         <GoogleAnalytics />

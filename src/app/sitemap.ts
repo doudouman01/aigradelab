@@ -3,7 +3,7 @@ import { getPosts, categories } from '../content/posts';
 import { tools } from '../data/tools';
 
 const locales = ['en', 'de', 'fr', 'es', 'ja', 'ko', 'pt', 'nl', 'it', 'ar'];
-const base = 'https://aigradelab.com';
+const base = 'https://www.aigradelab.com';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const entries: MetadataRoute.Sitemap = [];

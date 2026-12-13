@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const cat = categories.find(c => c.slug === slug);
   const catName = cat?.name || slug;
   const lang = isValidLocale(locale) ? locale : defaultLocale;
-  const base = 'https://aigradelab.com';
+  const base = 'https://www.aigradelab.com';
   const langAlternates: Record<string, string> = {};
   for (const l of locales) {
     langAlternates[l] = `${base}/${l}/category/${slug}`;

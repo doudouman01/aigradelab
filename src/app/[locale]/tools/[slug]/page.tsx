@@ -31,7 +31,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const gradeText = tool.grade ? ` [${t.tools.grade}: ${tool.grade}]` : '';
   // Noindex ungraded tools — thin content hurts AdSense approval
   const isGraded = tool.grade !== null && tool.scores !== null;
-  const base = 'https://aigradelab.com';
+  const base = 'https://www.aigradelab.com';
   const langAlternates: Record<string, string> = {};
   for (const l of locales) {
     langAlternates[l] = `${base}/${l}/tools/${slug}`;
@@ -82,7 +82,7 @@ export default async function ToolPage({ params }: Props) {
     ...(tool.grade && tool.scores ? {
       review: {
         '@type': 'Review',
-        author: { '@type': 'Organization', name: 'AIGradeLab', url: 'https://aigradelab.com' },
+        author: { '@type': 'Organization', name: 'AIGradeLab', url: 'https://www.aigradelab.com' },
         reviewRating: {
           '@type': 'Rating',
           ratingValue: ((tool.scores.ux + tool.scores.quality + tool.scores.value + tool.scores.integration + tool.scores.support) / 5).toFixed(1),

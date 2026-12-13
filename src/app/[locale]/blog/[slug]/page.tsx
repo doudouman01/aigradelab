@@ -36,7 +36,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     : arabicLocales.includes(lang) ? 500
     : 800;
   const isThinTranslation = lang !== 'en' && wordCount < thinThreshold;
-  const base = 'https://aigradelab.com';
+  const base = 'https://www.aigradelab.com';
   const langAlternates: Record<string, string> = {};
   for (const l of locales) {
     langAlternates[l] = `${base}/${l}/blog/${slug}`;
@@ -75,8 +75,8 @@ export default async function ArticlePage({ params }: Props) {
     datePublished: post.date,
     dateModified: post.lastTested || post.date,
     inLanguage: lang,
-    author: { '@type': 'Organization', name: 'AIGradeLab', url: 'https://aigradelab.com' },
-    publisher: { '@type': 'Organization', name: 'AIGradeLab', url: 'https://aigradelab.com' },
+    author: { '@type': 'Organization', name: 'AIGradeLab', url: 'https://www.aigradelab.com' },
+    publisher: { '@type': 'Organization', name: 'AIGradeLab', url: 'https://www.aigradelab.com' },
     ...(post.grade && post.scores ? {
       review: {
         '@type': 'Review',
