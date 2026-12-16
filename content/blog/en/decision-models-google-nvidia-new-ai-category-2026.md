@@ -50,4 +50,4 @@ readTime: "5 min read"
 
 <p><strong>Safety gets cheaper.</strong> One of the biggest barriers to deploying AI agents in enterprise settings has been the cost and latency of safety checks. Decision models make it economically feasible to run multiple safety assessments on every agent action.</p>
 
-<p>If you are building or evaluating AI agent platforms, understanding decision models is now essential. For more on how leading AI tools compare, see our <a href="/en/blog/chatgpt-vs-claude-vs-gemini-2026">ChatGPT vs Claude vs Gemini comparison</a> and our <a href="/en/blog/best-ai-tools-for-developers-2026">best AI tools for developers</a> guide.</p>
+<p>If you are building or evaluating AI agent platforms, understanding decision models is now essential. For more on how leading AI tools compare, see our <a href="/en/blog/chatgpt-vs-claude-vs-gemini-2026">ChatGPT vs Claude vs Gemini comparison</a> and our <a href="/en/blog/best-ai-tools-developers-2026">best AI tools for developers</a> guide.</p>

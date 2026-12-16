@@ -52,4 +52,4 @@ readTime: "5분 소요"
 
 <p>기술 산업 외부의 근로자와 기업에게 메시지는 분명합니다: AI 에이전트 시대는 오고 있는 것이 아니라 이미 도래했습니다. 문제는 에이전트가 일을 바꿀 것인지가 아니라, 그 변혁이 실리콘밸리 너머로 얼마나 빠르게 확산될 것인지입니다.</p>
 
-<p>팀 생산성을 높일 AI 도구를 찾고 계시다면, <a href="/ko/blog/best-ai-coding-tools-2026">최고의 AI 코딩 도구</a>와 <a href="/ko/blog/best-ai-tools-for-productivity-2026">최고의 AI 생산성 도구</a> 가이드를 확인하세요. 실용적인 계산기와 유틸리티는 <a href="https://toolcraftkit.com" target="_blank" rel="noopener">ToolCraftKit</a>에서 이용할 수 있습니다.</p>
+<p>팀 생산성을 높일 AI 도구를 찾고 계시다면, <a href="/ko/blog/best-ai-coding-tools-2026">최고의 AI 코딩 도구</a>와 <a href="/ko/blog/best-ai-productivity-tools-2026">최고의 AI 생산성 도구</a> 가이드를 확인하세요. 실용적인 계산기와 유틸리티는 <a href="https://toolcraftkit.com" target="_blank" rel="noopener">ToolCraftKit</a>에서 이용할 수 있습니다.</p>

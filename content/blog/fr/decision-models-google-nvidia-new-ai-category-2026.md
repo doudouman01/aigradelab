@@ -58,4 +58,4 @@ readTime: "5 min de lecture"
 
 <p>Ces développements s'inscrivent dans un contexte où les visites humaines des pages francophones de Wikipédia ont chuté de plus de 26 % entre janvier et novembre 2026, signe que l'IA transforme déjà profondément la consommation d'information en France.</p>
 
-<p>Si vous construisez ou évaluez des plateformes d'agents IA, comprendre les modèles de décision est désormais essentiel. Pour en savoir plus sur la comparaison des outils IA leaders, consultez notre <a href="/fr/blog/chatgpt-vs-claude-vs-gemini-2026">comparatif ChatGPT vs Claude vs Gemini</a> et notre guide des <a href="/fr/blog/best-ai-tools-for-developers-2026">meilleurs outils IA pour développeurs</a>.</p>
+<p>Si vous construisez ou évaluez des plateformes d'agents IA, comprendre les modèles de décision est désormais essentiel. Pour en savoir plus sur la comparaison des outils IA leaders, consultez notre <a href="/fr/blog/chatgpt-vs-claude-vs-gemini-2026">comparatif ChatGPT vs Claude vs Gemini</a> et notre guide des <a href="/fr/blog/best-ai-tools-developers-2026">meilleurs outils IA pour développeurs</a>.</p>

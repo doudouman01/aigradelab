@@ -58,4 +58,4 @@ readTime: "5분 소요"
 
 <p>또한 정부는 AI 생성물을 악용한 허위·과장 광고에 대해 실제 손해액의 최대 5배까지 배상하는 '징벌적 손해배상제'를 도입했습니다. AI 의사결정 모델은 이러한 허위 정보를 실시간으로 탐지하고 차단하는 데 활용될 수 있어, 규제 대응 측면에서도 한국 기업에 중요한 도구가 될 것입니다.</p>
 
-<p>AI 에이전트 플랫폼을 구축하거나 평가하고 있다면, 의사결정 모델을 이해하는 것이 이제 필수적입니다. 주요 AI 도구 비교에 대한 자세한 내용은 <a href="/ko/blog/chatgpt-vs-claude-vs-gemini-2026">ChatGPT vs Claude vs Gemini 비교</a> 및 <a href="/ko/blog/best-ai-tools-for-developers-2026">개발자용 최고의 AI 도구</a> 가이드를 참조하세요.</p>
+<p>AI 에이전트 플랫폼을 구축하거나 평가하고 있다면, 의사결정 모델을 이해하는 것이 이제 필수적입니다. 주요 AI 도구 비교에 대한 자세한 내용은 <a href="/ko/blog/chatgpt-vs-claude-vs-gemini-2026">ChatGPT vs Claude vs Gemini 비교</a> 및 <a href="/ko/blog/best-ai-tools-developers-2026">개발자용 최고의 AI 도구</a> 가이드를 참조하세요.</p>

@@ -52,4 +52,4 @@ readTime: "5 min leestijd"
 
 <p>Voor werknemers en bedrijven buiten de technologiesector is de boodschap duidelijk: het tijdperk van AI-agenten komt niet eraan. Het is er al. De vraag is niet meer óf agenten het werk zullen transformeren, maar hoe snel die transformatie zich buiten Silicon Valley zal verspreiden.</p>
 
-<p>Als u AI-tools verkent om de productiviteit van uw team te verhogen, bekijk dan onze gidsen over de <a href="/nl/blog/best-ai-coding-tools-2026">beste AI-codeertools</a> en de <a href="/nl/blog/best-ai-tools-for-productivity-2026">beste AI-productiviteitstools</a>. Voor praktische rekenhulpen en utilities bezoek <a href="https://toolcraftkit.com" target="_blank" rel="noopener">ToolCraftKit</a>.</p>
+<p>Als u AI-tools verkent om de productiviteit van uw team te verhogen, bekijk dan onze gidsen over de <a href="/nl/blog/best-ai-coding-tools-2026">beste AI-codeertools</a> en de <a href="/nl/blog/best-ai-productivity-tools-2026">beste AI-productiviteitstools</a>. Voor praktische rekenhulpen en utilities bezoek <a href="https://toolcraftkit.com" target="_blank" rel="noopener">ToolCraftKit</a>.</p>

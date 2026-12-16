@@ -60,4 +60,4 @@ readTime: "5분 소요"
 
 <p>한편, 문화체육관광부의 '생성형 AI 공정이용 안내서'를 둘러싸고 저작권 논쟁이 벌어지고 있습니다. 코리아스타트업포럼은 영리 목적의 AI 개발을 공정이용 판단에 불리한 요소로 규정한 것에 강하게 반발하고 있으며, 이는 AI 음악 생성에도 직접적인 영향을 미칠 전망입니다. 또한 AI 생성물 표시제 의무화와 허위 광고에 대한 최대 5배 징벌적 손해배상제 도입은 Lyria 4와 같은 도구를 사용하는 크리에이터들에게 새로운 규제 환경을 형성할 것입니다.</p>
 
-<p>크리에이티브 분야의 AI 도구에 대해 더 넓은 시각으로 알고 싶다면, <a href="/ko/blog/best-ai-music-generators-2026">최고의 AI 음악 생성기</a> 가이드와 <a href="/ko/blog/elevenlabs-review-2026">ElevenLabs 리뷰</a>를 확인하세요. 무료 창작 유틸리티가 필요하시면 <a href="https://toolcraftkit.com" target="_blank" rel="noopener">ToolCraftKit</a>에서 오디오 컨버터 등의 도구를 이용하실 수 있습니다.</p>
+<p>크리에이티브 분야의 AI 도구에 대해 더 넓은 시각으로 알고 싶다면, <a href="/ko/blog/best-ai-music-tools-2026">최고의 AI 음악 생성기</a> 가이드와 <a href="/ko/blog/elevenlabs-review-2026">ElevenLabs 리뷰</a>를 확인하세요. 무료 창작 유틸리티가 필요하시면 <a href="https://toolcraftkit.com" target="_blank" rel="noopener">ToolCraftKit</a>에서 오디오 컨버터 등의 도구를 이용하실 수 있습니다.</p>

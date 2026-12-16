@@ -52,4 +52,4 @@ readTime: "5分で読める"
 
 <p>テック業界以外の労働者や企業にとってメッセージは明確です：AIエージェントの時代は来るのではなく、すでに到来しています。問題はエージェントが仕事を変えるかどうかではなく、その変革がシリコンバレーの外にどれだけ速く広がるかです。</p>
 
-<p>チームの生産性を向上させるAIツールをお探しなら、<a href="/ja/blog/best-ai-coding-tools-2026">AIコーディングツールのベストガイド</a>や<a href="/ja/blog/best-ai-tools-for-productivity-2026">AI生産性ツールのベストガイド</a>をご覧ください。便利な計算ツールやユーティリティは<a href="https://toolcraftkit.com" target="_blank" rel="noopener">ToolCraftKit</a>をご利用ください。</p>
+<p>チームの生産性を向上させるAIツールをお探しなら、<a href="/ja/blog/best-ai-coding-tools-2026">AIコーディングツールのベストガイド</a>や<a href="/ja/blog/best-ai-productivity-tools-2026">AI生産性ツールのベストガイド</a>をご覧ください。便利な計算ツールやユーティリティは<a href="https://toolcraftkit.com" target="_blank" rel="noopener">ToolCraftKit</a>をご利用ください。</p>

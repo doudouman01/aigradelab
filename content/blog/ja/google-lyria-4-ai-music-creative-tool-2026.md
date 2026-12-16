@@ -60,4 +60,4 @@ readTime: "5分で読める"
 
 <p>さらに、GeminiアプリにはすでにLyria 3が追加されており、AI音楽は日本市場でも急速に広がっています。三井住友銀行のAIオペレーター導入やpixivのガイドライン改定など、日本社会全体でAI生成コンテンツとの共存ルールが模索される中、Lyria 4のような制御性の高いツールは、プロのクリエイターにとって特に歓迎される存在となるでしょう。</p>
 
-<p>クリエイティブ分野のAIツールについてより広い視点で知りたい方は、<a href="/ja/blog/best-ai-music-generators-2026">最高のAI音楽ジェネレーター</a>ガイドや<a href="/ja/blog/elevenlabs-review-2026">ElevenLabsレビュー</a>をご覧ください。無料のクリエイティブユーティリティについては、<a href="https://toolcraftkit.com" target="_blank" rel="noopener">ToolCraftKit</a>でオーディオコンバーターなどのツールをご利用いただけます。</p>
+<p>クリエイティブ分野のAIツールについてより広い視点で知りたい方は、<a href="/ja/blog/best-ai-music-tools-2026">最高のAI音楽ジェネレーター</a>ガイドや<a href="/ja/blog/elevenlabs-review-2026">ElevenLabsレビュー</a>をご覧ください。無料のクリエイティブユーティリティについては、<a href="https://toolcraftkit.com" target="_blank" rel="noopener">ToolCraftKit</a>でオーディオコンバーターなどのツールをご利用いただけます。</p>

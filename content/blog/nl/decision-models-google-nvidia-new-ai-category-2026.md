@@ -58,4 +58,4 @@ readTime: "5 min leestijd"
 
 <p>Staatssecretaris Aerdts bereidt daarnaast besluitvorming voor over een Nederlands AI-veiligheidinstituut, waarover in december 2026 een adviesrapport aan de Tweede Kamer wordt aangeboden. Dit instituut zou een cruciale rol kunnen spelen bij het beoordelen van beslissingsmodellen en hun impact op de Nederlandse samenleving.</p>
 
-<p>Als je AI-agentplatformen bouwt of evalueert, is het begrijpen van beslissingsmodellen nu essentieel. Voor meer informatie over hoe toonaangevende AI-tools zich verhouden, bekijk onze <a href="/nl/blog/chatgpt-vs-claude-vs-gemini-2026">vergelijking ChatGPT vs Claude vs Gemini</a> en onze gids over de <a href="/nl/blog/best-ai-tools-for-developers-2026">beste AI-tools voor ontwikkelaars</a>.</p>
+<p>Als je AI-agentplatformen bouwt of evalueert, is het begrijpen van beslissingsmodellen nu essentieel. Voor meer informatie over hoe toonaangevende AI-tools zich verhouden, bekijk onze <a href="/nl/blog/chatgpt-vs-claude-vs-gemini-2026">vergelijking ChatGPT vs Claude vs Gemini</a> en onze gids over de <a href="/nl/blog/best-ai-tools-developers-2026">beste AI-tools voor ontwikkelaars</a>.</p>
