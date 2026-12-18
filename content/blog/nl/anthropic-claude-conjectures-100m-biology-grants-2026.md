@@ -42,6 +42,20 @@ readTime: "5 min leestijd"
 
 <p><strong>Een nieuw model voor AI-bedrijven.</strong> Als Claude Conjectures slaagt, verwacht dan dat andere AI-labs vergelijkbare programma's lanceren. Google DeepMind heeft al AI-gedreven wetenschappelijke doorbraken gedemonstreerd met AlphaFold.</p>
 
+<h2>De subsidiestructuur in detail</h2>
+
+<p>Anthropic accepteert aanvragen van individuele onderzoekers, kleine teams en laboratoria wereldwijd. Elk geaccepteerd project ontvangt $120.000 aan directe financiering — zonder voorwaarden anders dan het rapporteren van resultaten, positief of negatief — plus $100.000 aan Claude API-credits ter ondersteuning van computationele analyse tijdens het onderzoek.</p>
+
+<p>De totale financieringsomvang bedraagt tot $100 miljoen, wat bij $220.000 per project ongeveer 450 onderzoeksteams zou kunnen ondersteunen. Die schaal zou Claude Conjectures tot een van de grotere biologische onderzoeksprogramma's van 2026 maken.</p>
+
+<p>Cruciaal is dat Anthropic zegt alle resultaten te publiceren, ongeacht de uitkomst. Als een vermoeden onjuist blijkt, wordt ook dat negatieve resultaat gepubliceerd. Dit is significant omdat negatieve resultaten berucht ondervertegenwoordigd zijn in de wetenschap.</p>
+
+<h2>Vergelijking met andere AI-wetenschapsprogramma's</h2>
+
+<p>Anthropic is niet het eerste AI-bedrijf dat de wetenschappelijke wereld betreedt. Google DeepMinds AlphaFold voorspelde de structuren van vrijwel alle bekende eiwitten en won in 2024 een Nobelprijs. Microsoft Research heeft samengewerkt met laboratoria op het gebied van materiaalkunde en geneesmiddelenontdekking. Maar die programma's gebruikten AI als hulpmiddel binnen bestaande onderzoekskaders.</p>
+
+<p>Claude Conjectures keert die relatie om. De AI stelt de vragen en wetenschappers beantwoorden ze. Die omkering is wat het programma zowel opwindend als controversieel maakt. Het vertegenwoordigt een fundamenteel andere visie op de rol van AI in de wetenschap: niet als onderzoeksassistent, maar als onderzoeksdirecteur.</p>
+
 <h2>Moeten wetenschappers zich aanmelden?</h2>
 
 <p>Het praktische argument is eenvoudig: $120.000 in contanten en $100.000 aan rekentegoeden is betekenisvolle financiering, vooral voor onderzoekers aan het begin van hun carrière. De hypothesen zijn openbaar beschikbaar voor beoordeling voordat iemand tijd investeert in het testen ervan.</p>

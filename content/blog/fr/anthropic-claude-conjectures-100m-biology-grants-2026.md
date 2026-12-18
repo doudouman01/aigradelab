@@ -42,6 +42,20 @@ readTime: "5 min de lecture"
 
 <p><strong>Un nouveau modèle pour les entreprises d'IA.</strong> Si Claude Conjectures réussit, attendez-vous à ce que d'autres labos d'IA lancent des programmes similaires. Google DeepMind a déjà démontré des percées scientifiques pilotées par l'IA avec AlphaFold. Anthropic entre désormais en concurrence sur un axe différent : non seulement construire de meilleurs modèles, mais les utiliser pour faire avancer directement les connaissances humaines.</p>
 
+<h2>Structure des subventions en détail</h2>
+
+<p>Anthropic accepte les candidatures de chercheurs individuels, de petites équipes et de laboratoires du monde entier. Chaque projet accepté reçoit 120 000 $ de financement direct — sans conditions autres que la publication des résultats, positifs ou négatifs — plus 100 000 $ en crédits API Claude pour soutenir l'analyse computationnelle pendant la recherche.</p>
+
+<p>L'enveloppe totale de financement peut atteindre 100 millions de dollars, ce qui, à 220 000 $ par projet, pourrait soutenir environ 450 équipes de recherche. Cette échelle ferait de Claude Conjectures l'un des plus grands programmes de financement de recherche biologique lancés en 2026.</p>
+
+<p>Point crucial, Anthropic affirme qu'elle publiera tous les résultats quel que soit leur issue. Si une conjecture s'avère fausse, ce résultat négatif sera également publié. C'est significatif car les résultats négatifs sont notoirement sous-rapportés en science, créant un biais de publication qui déforme la littérature.</p>
+
+<h2>Comparaison avec d'autres programmes IA-science</h2>
+
+<p>Anthropic n'est pas la première entreprise d'IA à investir dans la recherche scientifique. AlphaFold de Google DeepMind a prédit les structures de pratiquement toutes les protéines connues, remportant un prix Nobel en 2024. Microsoft Research s'est associé à des laboratoires en science des matériaux et en découverte de médicaments. Mais ces programmes utilisaient l'IA comme outil au sein de cadres de recherche existants.</p>
+
+<p>Claude Conjectures inverse cette relation. L'IA pose les questions et les scientifiques y répondent. Cette inversion est ce qui rend le programme à la fois passionnant et controversé. Elle représente une vision fondamentalement différente du rôle de l'IA dans la science : non pas comme assistant de recherche, mais comme directeur de recherche.</p>
+
 <h2>Les scientifiques devraient-ils postuler ?</h2>
 
 <p>L'argument pratique est simple : 120 000 $ en espèces et 100 000 $ en crédits de calcul représentent un financement significatif, surtout pour les chercheurs en début de carrière ou les laboratoires dans des pays aux budgets de recherche limités. Les hypothèses sont disponibles publiquement pour examen avant que quiconque n'engage du temps à les tester.</p>

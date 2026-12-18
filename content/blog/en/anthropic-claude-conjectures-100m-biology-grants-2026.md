@@ -36,6 +36,20 @@ readTime: "5 min read"
 
 <p><strong>A new model for AI companies.</strong> If Claude Conjectures succeeds, expect other AI labs to launch similar programs. Google DeepMind has already demonstrated AI-driven scientific breakthroughs with AlphaFold. Anthropic is now competing on a different axis: not just building better models, but using them to advance human knowledge directly.</p>
 
+<h2>The Grant Structure in Detail</h2>
+
+<p>Anthropic is accepting applications from individual researchers, small teams, and labs worldwide. Each accepted project receives $120,000 in direct cash funding — no strings attached beyond reporting results, positive or negative — plus $100,000 in Claude API credits to support computational analysis during the research.</p>
+
+<p>The total funding envelope is up to $100 million, which at $220,000 per project could support roughly 450 research teams. That scale would make Claude Conjectures one of the larger biology research funding programs launched in 2026, comparable in scope to some NIH grant mechanisms though very different in structure.</p>
+
+<p>Critically, Anthropic says it will publish all results regardless of outcome. If a conjecture turns out to be wrong, that negative result gets published too. This is significant because negative results are notoriously underreported in science, creating a publication bias that distorts the literature. If Anthropic follows through on this commitment, the program could contribute to a healthier publication ecosystem even if most of the hypotheses fail.</p>
+
+<h2>Comparisons to Other AI-Science Programs</h2>
+
+<p>Anthropic is not the first AI company to push into scientific research. Google DeepMind's AlphaFold predicted the structures of virtually all known proteins, earning a Nobel Prize in 2024. Microsoft Research has partnered with labs on materials science and drug discovery. But those programs used AI as a tool within existing research frameworks — scientists set the questions, and AI helped answer them.</p>
+
+<p>Claude Conjectures inverts that relationship. The AI sets the questions, and scientists answer them. That inversion is what makes the program both exciting and controversial. It represents a fundamentally different vision of AI's role in science: not as a research assistant, but as a research director.</p>
+
 <h2>Should Scientists Apply?</h2>
 
 <p>The practical case is straightforward: $120,000 in cash and $100,000 in compute credits is meaningful funding, especially for early-career researchers or labs in countries with limited research budgets. The hypotheses are publicly available for review before anyone commits time to testing them.</p>

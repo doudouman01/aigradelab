@@ -42,6 +42,20 @@ readTime: "5 min di lettura"
 
 <p><strong>Un nuovo modello per le aziende di IA.</strong> Se Claude Conjectures ha successo, aspettiamoci che altri laboratori di IA lancino programmi simili. Google DeepMind ha già dimostrato scoperte scientifiche guidate dall'IA con AlphaFold. Anthropic ora compete su un asse diverso.</p>
 
+<h2>La struttura dei finanziamenti nel dettaglio</h2>
+
+<p>Anthropic accetta candidature da ricercatori individuali, piccoli team e laboratori di tutto il mondo. Ogni progetto accettato riceve 120.000 $ di finanziamento diretto — senza condizioni oltre alla pubblicazione dei risultati, positivi o negativi — più 100.000 $ in crediti API Claude per supportare l'analisi computazionale durante la ricerca.</p>
+
+<p>L'importo totale dei finanziamenti è fino a 100 milioni di dollari, che a 220.000 $ per progetto potrebbe sostenere circa 450 team di ricerca. Questa scala renderebbe Claude Conjectures uno dei più grandi programmi di finanziamento della ricerca biologica lanciati nel 2026.</p>
+
+<p>Punto cruciale, Anthropic afferma che pubblicherà tutti i risultati indipendentemente dall'esito. Se una congettura si rivela errata, anche quel risultato negativo viene pubblicato. Questo è significativo perché i risultati negativi sono notoriamente sottoriportati nella scienza.</p>
+
+<h2>Confronto con altri programmi IA-scienza</h2>
+
+<p>Anthropic non è la prima azienda di IA a spingersi nella ricerca scientifica. AlphaFold di Google DeepMind ha predetto le strutture di praticamente tutte le proteine conosciute, vincendo un Premio Nobel nel 2024. Microsoft Research ha collaborato con laboratori in scienza dei materiali e scoperta di farmaci. Ma quei programmi usavano l'IA come strumento all'interno di framework di ricerca esistenti.</p>
+
+<p>Claude Conjectures inverte quella relazione. L'IA pone le domande e gli scienziati rispondono. Questa inversione è ciò che rende il programma tanto entusiasmante quanto controverso. Rappresenta una visione fondamentalmente diversa del ruolo dell'IA nella scienza: non come assistente di ricerca, ma come direttore di ricerca.</p>
+
 <h2>Gli scienziati dovrebbero candidarsi?</h2>
 
 <p>L'argomento pratico è semplice: 120.000 $ in contanti e 100.000 $ in crediti di calcolo sono un finanziamento significativo, soprattutto per ricercatori all'inizio della carriera o laboratori con budget limitati. Le ipotesi sono disponibili pubblicamente per essere esaminate prima che qualcuno impegni tempo a testarle.</p>

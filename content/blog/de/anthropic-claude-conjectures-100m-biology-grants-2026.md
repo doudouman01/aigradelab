@@ -42,6 +42,20 @@ readTime: "5 Min. Lesezeit"
 
 <p><strong>Ein neues Modell für KI-Unternehmen.</strong> Wenn Claude Conjectures erfolgreich ist, werden andere KI-Labore ähnliche Programme starten. Google DeepMind hat mit AlphaFold bereits KI-getriebene wissenschaftliche Durchbrüche demonstriert. Anthropic konkurriert nun auf einer anderen Achse: nicht nur bessere Modelle bauen, sondern sie nutzen, um menschliches Wissen direkt voranzubringen.</p>
 
+<h2>Die Förderstruktur im Detail</h2>
+
+<p>Anthropic nimmt Bewerbungen von einzelnen Forschern, kleinen Teams und Laboren weltweit an. Jedes akzeptierte Projekt erhält 120.000 $ direkte Finanzierung — ohne Bedingungen außer der Berichterstattung über die Ergebnisse, ob positiv oder negativ — plus 100.000 $ in Claude API-Credits zur Unterstützung der Computeranalyse während der Forschung.</p>
+
+<p>Die Gesamtfördersumme beträgt bis zu 100 Millionen Dollar, was bei 220.000 $ pro Projekt etwa 450 Forschungsteams unterstützen könnte. Dieser Umfang würde Claude Conjectures zu einem der größten Biologieforschungsförderprogramme machen, die 2026 gestartet wurden.</p>
+
+<p>Entscheidend ist, dass Anthropic alle Ergebnisse unabhängig vom Ausgang veröffentlichen will. Wenn sich eine Vermutung als falsch herausstellt, wird auch dieses negative Ergebnis publiziert. Das ist bedeutsam, weil negative Ergebnisse in der Wissenschaft notorisch unterberichtet werden.</p>
+
+<h2>Vergleich mit anderen KI-Wissenschaftsprogrammen</h2>
+
+<p>Anthropic ist nicht das erste KI-Unternehmen, das in die wissenschaftliche Forschung vordringt. Google DeepMinds AlphaFold sagte die Strukturen nahezu aller bekannten Proteine voraus und gewann 2024 einen Nobelpreis. Microsoft Research hat mit Laboren in der Materialwissenschaft und Wirkstoffentdeckung zusammengearbeitet. Doch diese Programme nutzten KI als Werkzeug innerhalb bestehender Forschungsrahmen.</p>
+
+<p>Claude Conjectures kehrt diese Beziehung um. Die KI stellt die Fragen und Wissenschaftler beantworten sie. Diese Umkehrung macht das Programm sowohl aufregend als auch umstritten. Es repräsentiert eine fundamental andere Vision der Rolle von KI in der Wissenschaft: nicht als Forschungsassistent, sondern als Forschungsdirektor.</p>
+
 <h2>Sollten Wissenschaftler sich bewerben?</h2>
 
 <p>Das praktische Argument ist einfach: 120.000 $ in bar und 100.000 $ an Rechenleistungs-Guthaben sind eine bedeutende Förderung, insbesondere für Nachwuchsforscher oder Labore in Ländern mit begrenzten Forschungsbudgets. Die Hypothesen stehen öffentlich zur Prüfung bereit, bevor jemand Zeit für Tests aufwendet.</p>

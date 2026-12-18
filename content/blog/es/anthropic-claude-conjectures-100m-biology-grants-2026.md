@@ -42,6 +42,20 @@ readTime: "5 min de lectura"
 
 <p><strong>Un nuevo modelo para empresas de IA.</strong> Si Claude Conjectures tiene éxito, esperemos que otros laboratorios de IA lancen programas similares. Google DeepMind ya ha demostrado avances científicos impulsados por IA con AlphaFold. Anthropic ahora compite en un eje diferente: no solo construir mejores modelos, sino usarlos para avanzar directamente el conocimiento humano.</p>
 
+<h2>Estructura de las subvenciones en detalle</h2>
+
+<p>Anthropic acepta solicitudes de investigadores individuales, equipos pequeños y laboratorios de todo el mundo. Cada proyecto aceptado recibe 120.000 $ en financiación directa — sin condiciones más allá de reportar resultados, positivos o negativos — más 100.000 $ en créditos API de Claude para apoyar el análisis computacional durante la investigación.</p>
+
+<p>La envolvente total de financiación es de hasta 100 millones de dólares, lo que a 220.000 $ por proyecto podría apoyar aproximadamente 450 equipos de investigación. Esa escala haría de Claude Conjectures uno de los mayores programas de financiación de investigación biológica lanzados en 2026.</p>
+
+<p>De forma crucial, Anthropic dice que publicará todos los resultados independientemente del resultado. Si una conjetura resulta ser incorrecta, ese resultado negativo también se publica. Esto es significativo porque los resultados negativos son notoriamente infrareportados en ciencia.</p>
+
+<h2>Comparaciones con otros programas IA-ciencia</h2>
+
+<p>Anthropic no es la primera empresa de IA en impulsar la investigación científica. AlphaFold de Google DeepMind predijo las estructuras de prácticamente todas las proteínas conocidas, ganando un Premio Nobel en 2024. Microsoft Research se ha asociado con laboratorios en ciencia de materiales y descubrimiento de fármacos. Pero esos programas usaban la IA como herramienta dentro de marcos de investigación existentes.</p>
+
+<p>Claude Conjectures invierte esa relación. La IA plantea las preguntas y los científicos las responden. Esa inversión es lo que hace el programa tanto emocionante como controvertido. Representa una visión fundamentalmente diferente del papel de la IA en la ciencia: no como asistente de investigación, sino como director de investigación.</p>
+
 <h2>¿Deberían los científicos solicitar?</h2>
 
 <p>El argumento práctico es sencillo: 120 000 $ en efectivo y 100 000 $ en créditos de computación son una financiación significativa, especialmente para investigadores al inicio de su carrera o laboratorios en países con presupuestos limitados. Las hipótesis están disponibles públicamente para revisión antes de que nadie comprometa tiempo a probarlas.</p>

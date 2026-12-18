@@ -42,6 +42,20 @@ readTime: "5 min de leitura"
 
 <p><strong>Um novo modelo para empresas de IA.</strong> Se Claude Conjectures for bem-sucedido, espere que outros laboratórios de IA lancem programas semelhantes. O Google DeepMind já demonstrou avanços científicos impulsionados por IA com o AlphaFold. A Anthropic agora compete em um eixo diferente.</p>
 
+<h2>Estrutura das bolsas em detalhe</h2>
+
+<p>A Anthropic aceita candidaturas de pesquisadores individuais, pequenas equipes e laboratórios do mundo todo. Cada projeto aceito recebe US$ 120.000 em financiamento direto — sem condições além de reportar resultados, positivos ou negativos — mais US$ 100.000 em créditos API Claude para apoiar a análise computacional durante a pesquisa.</p>
+
+<p>O envelope total de financiamento é de até US$ 100 milhões, o que a US$ 220.000 por projeto poderia apoiar aproximadamente 450 equipes de pesquisa. Essa escala faria do Claude Conjectures um dos maiores programas de financiamento de pesquisa biológica lançados em 2026.</p>
+
+<p>Crucialmente, a Anthropic diz que publicará todos os resultados independentemente do desfecho. Se uma conjectura se provar errada, esse resultado negativo também é publicado. Isso é significativo porque resultados negativos são notoriamente sub-reportados na ciência.</p>
+
+<h2>Comparações com outros programas IA-ciência</h2>
+
+<p>A Anthropic não é a primeira empresa de IA a investir em pesquisa científica. O AlphaFold do Google DeepMind previu as estruturas de praticamente todas as proteínas conhecidas, ganhando um Prêmio Nobel em 2024. A Microsoft Research fez parcerias com laboratórios em ciência de materiais e descoberta de medicamentos. Mas esses programas usaram a IA como ferramenta dentro de frameworks de pesquisa existentes.</p>
+
+<p>O Claude Conjectures inverte essa relação. A IA coloca as perguntas e os cientistas as respondem. Essa inversão é o que torna o programa tanto empolgante quanto controverso. Representa uma visão fundamentalmente diferente do papel da IA na ciência: não como assistente de pesquisa, mas como diretor de pesquisa.</p>
+
 <h2>Cientistas devem se candidatar?</h2>
 
 <p>O argumento prático é direto: US$ 120.000 em dinheiro e US$ 100.000 em créditos de computação é um financiamento significativo, especialmente para pesquisadores em início de carreira ou laboratórios com orçamentos limitados. As hipóteses estão disponíveis publicamente para revisão antes que alguém comprometa tempo para testá-las.</p>
