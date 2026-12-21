@@ -6,7 +6,7 @@ import GradeBadge from '../../../../components/GradeBadge';
 import ScoreCard from '../../../../components/ScoreCard';
 import { getTranslations, isValidLocale, defaultLocale, locales } from '../../../../lib/i18n';
 import { getToolI18n } from '../../../../data/tool-i18n';
-import BrevoCaptureFR from '../../../../components/BrevoCaptureFR';
+// BrevoCaptureFR removed — SDP email sequence not relevant for AI tools audience
 import type { Metadata } from 'next';
 
 type Props = { params: Promise<{ locale: string; slug: string }> };
@@ -164,11 +164,7 @@ export default async function ToolPage({ params }: Props) {
           </p>
         )}
 
-        {lang === 'fr' && (
-          <div style={{ maxWidth: '760px', margin: '0 auto' }}>
-            <BrevoCaptureFR />
-          </div>
-        )}
+        {/* Brevo FR capture disabled — SDP sequence not relevant for AI tools audience */}
 
         {related.length > 0 && (
           <div className="tool-related">

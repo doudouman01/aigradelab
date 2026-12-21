@@ -4,7 +4,8 @@ import GradeBadge from '../../../../components/GradeBadge';
 import ScoreCard from '../../../../components/ScoreCard';
 import ComparisonTable from '../../../../components/ComparisonTable';
 import { getTranslations, isValidLocale, defaultLocale, locales } from '../../../../lib/i18n';
-import BrevoCaptureFR from '../../../../components/BrevoCaptureFR';
+// BrevoCaptureFR removed — SDP email sequence not relevant for AI tools audience
+// TODO: replace with AIGradeLab-specific Brevo list when created
 import type { Metadata } from 'next';
 
 type Props = { params: Promise<{ locale: string; slug: string }> };
@@ -147,11 +148,8 @@ export default async function ArticlePage({ params }: Props) {
           </div>
         )}
 
-        {lang === 'fr' && (
-          <div style={{ maxWidth: '760px', margin: '0 auto' }}>
-            <BrevoCaptureFR />
-          </div>
-        )}
+        {/* Brevo FR capture disabled — SDP sequence not relevant for AI tools audience */}
+        {/* Will be replaced with AIGradeLab-specific list when Brevo list is created */}
 
         <div className="tck-promo" style={{ maxWidth: '760px', margin: '0 auto 40px' }}>
           <div className="tck-promo-text">
