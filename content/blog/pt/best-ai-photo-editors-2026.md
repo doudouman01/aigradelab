@@ -215,4 +215,11 @@ readTime: "13 min de leitura"
 <h3>A IA consegue ampliar fotos sem perder qualidade?</h3>
 <p>Sim: o <strong>Topaz Photo AI</strong> é o melhor nisso. Ele realmente adiciona detalhes ao ampliar, não apenas desfoque. Os resultados são impressionantes em ampliações de 2 a 4x. Acima de 6x, até a IA tem dificuldade de manter a qualidade.</p>
 
+<div style="background:#eef2ff;border:1px solid #c7d2fe;border-radius:10px;padding:20px;margin:24px 0;text-align:center">
+<h3 style="margin:0 0 8px;font-size:1.1rem;color:#1e3a5f">Também vale a pena: Pixpa</h3>
+<p style="font-size:0.95rem;color:#475569;margin:0 0 12px">Precisa de um site com galerias de clientes e loja online? Pixpa é um criador de sites para fotógrafos, artistas e designers.</p>
+<a href="https://www.pixpa.com?via=xavier-86779e" target="_blank" rel="noopener sponsored" style="display:inline-block;padding:10px 24px;background:#4f46e5;color:#fff;border-radius:6px;text-decoration:none;font-weight:600;font-size:0.95rem">Conhecer Pixpa →</a>
+<p style="font-size:0.75rem;color:#94a3b8;margin:10px 0 0">Link de afiliado: podemos receber uma comissão, sem custo extra para você.</p>
+</div>
+
 <p><em>Todas as ferramentas foram testadas pelo AIGradeLab em fluxos de edição de fotografia, e-commerce e design. As notas refletem o valor prático de edição em novembro de 2026. Preços verificados no site de cada plataforma.</em></p>

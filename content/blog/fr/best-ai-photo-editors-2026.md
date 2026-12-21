@@ -200,4 +200,11 @@ readTime: "13 min de lecture"
 <p>Canva Gratuit, Photoroom Gratuit, Remove.bg Gratuit et Remini Gratuit offrent tous une retouche IA utilisable sans frais. Pour une qualité professionnelle, les offres payantes (10 à 23 $/mois) valent la mise à niveau.</p>
 <h3>L'IA peut-elle agrandir des photos sans perte de qualité ?</h3>
 <p>Oui : <strong>Topaz Photo AI</strong> est le meilleur pour cela. Il ajoute réellement du détail à l'agrandissement, pas seulement du flou. Les résultats sont impressionnants pour des agrandissements de 2 à 4 fois. Au-delà de 6 fois, même l'IA peine à conserver la qualité.</p>
+<div style="background:#eef2ff;border:1px solid #c7d2fe;border-radius:10px;padding:20px;margin:24px 0;text-align:center">
+<h3 style="margin:0 0 8px;font-size:1.1rem;color:#1e3a5f">À découvrir aussi : Pixpa</h3>
+<p style="font-size:0.95rem;color:#475569;margin:0 0 12px">Besoin d un site portfolio avec galeries clients et boutique en ligne ? Pixpa est un créateur de sites web conçu pour les photographes, artistes et designers.</p>
+<a href="https://www.pixpa.com?via=xavier-86779e" target="_blank" rel="noopener sponsored" style="display:inline-block;padding:10px 24px;background:#4f46e5;color:#fff;border-radius:6px;text-decoration:none;font-weight:600;font-size:0.95rem">Découvrir Pixpa →</a>
+<p style="font-size:0.75rem;color:#94a3b8;margin:10px 0 0">Lien d affiliation : nous pouvons recevoir une commission, sans frais pour vous.</p>
+</div>
+
 <p><em>Chaque outil a été testé par AIGradeLab dans des workflows de photographie, d'e-commerce et de retouche pour le design. Les notes reflètent la valeur concrète en retouche en novembre 2026. Tarifs vérifiés sur le site de chaque plateforme.</em></p>

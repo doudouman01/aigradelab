@@ -215,4 +215,11 @@ readTime: "13 min read"
 <h3>Can AI upscale photos without losing quality?</h3>
 <p>Yes — <strong>Topaz Photo AI</strong> is the best at this. It genuinely adds detail when upscaling, not just blur. Results are impressive for 2-4x enlargements. Beyond 6x, even AI struggles to maintain quality.</p>
 
+<div style="background:#eef2ff;border:1px solid #c7d2fe;border-radius:10px;padding:20px;margin:24px 0;text-align:center">
+<h3 style="margin:0 0 8px;font-size:1.1rem;color:#1e3a5f">Also worth a look: Pixpa</h3>
+<p style="font-size:0.95rem;color:#475569;margin:0 0 12px">Need a portfolio website with client galleries and an online store? Pixpa is a website builder made for photographers, artists and designers — all in one platform.</p>
+<a href="https://www.pixpa.com?via=xavier-86779e" target="_blank" rel="noopener sponsored" style="display:inline-block;padding:10px 24px;background:#4f46e5;color:#fff;border-radius:6px;text-decoration:none;font-weight:600;font-size:0.95rem">Visit Pixpa →</a>
+<p style="font-size:0.75rem;color:#94a3b8;margin:10px 0 0">Affiliate link: we may earn a commission at no extra cost to you.</p>
+</div>
+
 <p><em>Every tool was tested by AIGradeLab across photography, e-commerce, and design editing workflows. Grades reflect practical editing value as of November 2026. Pricing verified on each platform's website.</em></p>
