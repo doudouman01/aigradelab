@@ -6,6 +6,7 @@ import GradeBadge from '../../../../components/GradeBadge';
 import ScoreCard from '../../../../components/ScoreCard';
 import { getTranslations, isValidLocale, defaultLocale, locales } from '../../../../lib/i18n';
 import { getToolI18n } from '../../../../data/tool-i18n';
+import BrevoCaptureFR from '../../../../components/BrevoCaptureFR';
 import type { Metadata } from 'next';
 
 type Props = { params: Promise<{ locale: string; slug: string }> };
@@ -161,6 +162,12 @@ export default async function ToolPage({ params }: Props) {
           <p className="tool-affiliate-disclosure" style={{ fontSize: '0.8rem', color: '#888', marginTop: '0.5rem' }}>
             {t.tools.affiliateDisclosure}
           </p>
+        )}
+
+        {lang === 'fr' && (
+          <div style={{ maxWidth: '760px', margin: '0 auto' }}>
+            <BrevoCaptureFR />
+          </div>
         )}
 
         {related.length > 0 && (

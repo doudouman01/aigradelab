@@ -4,6 +4,7 @@ import GradeBadge from '../../../../components/GradeBadge';
 import ScoreCard from '../../../../components/ScoreCard';
 import ComparisonTable from '../../../../components/ComparisonTable';
 import { getTranslations, isValidLocale, defaultLocale, locales } from '../../../../lib/i18n';
+import BrevoCaptureFR from '../../../../components/BrevoCaptureFR';
 import type { Metadata } from 'next';
 
 type Props = { params: Promise<{ locale: string; slug: string }> };
@@ -143,6 +144,12 @@ export default async function ArticlePage({ params }: Props) {
             }}>
               {t.article.tryCta} {post.toolName || 'this tool'} →
             </a>
+          </div>
+        )}
+
+        {lang === 'fr' && (
+          <div style={{ maxWidth: '760px', margin: '0 auto' }}>
+            <BrevoCaptureFR />
           </div>
         )}
 
