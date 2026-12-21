@@ -157,6 +157,11 @@ export default async function ToolPage({ params }: Props) {
             </Link>
           )}
         </div>
+        {tool.affiliateUrl && (
+          <p className="tool-affiliate-disclosure" style={{ fontSize: '0.8rem', color: '#888', marginTop: '0.5rem' }}>
+            {t.tools.affiliateDisclosure}
+          </p>
+        )}
 
         {related.length > 0 && (
           <div className="tool-related">

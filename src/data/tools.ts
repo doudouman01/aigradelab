@@ -197,7 +197,7 @@ export const tools: Tool[] = [
   tool('murf', 'Murf AI', 'audio', 'https://murf.ai',
     'AI voice generator for voiceovers, presentations and e-learning.',
     { ux: 8.5, quality: 8.0, value: 7.0, integration: 7.5, support: 7.5 },
-    null, null, 'Freemium', 'Best for professional voiceovers'),
+    'https://get.murf.ai/y7v4y3afk4a0', null, 'Freemium', 'Best for professional voiceovers'),
   tool('suno', 'Suno', 'audio', 'https://suno.com',
     'AI music generator that creates full songs from text prompts.',
     { ux: 9.0, quality: 9.0, value: 8.5, integration: 6.5, support: 7.0 },

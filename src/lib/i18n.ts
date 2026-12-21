@@ -73,6 +73,7 @@ export type Translations = {
     metaTitle: string; metaDesc: string; title: string; subtitle: string;
     allTools: string; graded: string; notYetGraded: string;
     visitSite: string; readReview: string; viewTool: string;
+    affiliateDisclosure: string;
     grade: string; pricing: string; category: string; highlight: string;
     scores: string; notGradedYet: string; notGradedDesc: string;
     relatedArticles: string; backToTools: string;
@@ -202,6 +203,7 @@ export const translations: Record<Locale, Translations> = {
       title: 'AI Tools Directory', subtitle: 'Every AI tool, tested and graded with transparent scores.',
       allTools: 'All Tools', graded: 'Graded', notYetGraded: 'Not Yet Graded',
       visitSite: 'Visit Website', readReview: 'Read Full Review', viewTool: 'View Tool',
+      affiliateDisclosure: 'This is an affiliate link: we may earn a commission at no extra cost to you.',
       grade: 'Grade', pricing: 'Pricing', category: 'Category', highlight: 'Key Strength',
       scores: 'Test Scores', notGradedYet: 'Not Yet Graded', notGradedDesc: 'This tool is in our testing queue. Check back soon for a full independent review.',
       relatedArticles: 'Related Articles', backToTools: '← Back to All Tools',
@@ -337,6 +339,7 @@ export const translations: Record<Locale, Translations> = {
       title: 'KI-Tools Verzeichnis', subtitle: 'Jedes KI-Tool, getestet und mit transparenten Bewertungen benotet.',
       allTools: 'Alle Tools', graded: 'Benotet', notYetGraded: 'Noch nicht benotet',
       visitSite: 'Website besuchen', readReview: 'Vollständige Bewertung lesen', viewTool: 'Tool ansehen',
+      affiliateDisclosure: 'Affiliate-Link: Wir erhalten ggf. eine Provision, für Sie ohne Mehrkosten.',
       grade: 'Note', pricing: 'Preis', category: 'Kategorie', highlight: 'Hauptstärke',
       scores: 'Testergebnisse', notGradedYet: 'Noch nicht benotet', notGradedDesc: 'Dieses Tool befindet sich in unserer Testwarteschlange. Schauen Sie bald wieder vorbei.',
       relatedArticles: 'Verwandte Artikel', backToTools: '← Zurück zu allen Tools',
@@ -472,6 +475,7 @@ export const translations: Record<Locale, Translations> = {
       title: 'Répertoire d\'outils IA', subtitle: 'Chaque outil IA, testé et noté avec des scores transparents.',
       allTools: 'Tous les outils', graded: 'Notés', notYetGraded: 'Pas encore notés',
       visitSite: 'Visiter le site', readReview: 'Lire le test complet', viewTool: 'Voir l\'outil',
+      affiliateDisclosure: 'Lien d\'affiliation : nous pouvons recevoir une commission, sans frais pour vous.',
       grade: 'Note', pricing: 'Tarif', category: 'Catégorie', highlight: 'Point fort',
       scores: 'Scores du test', notGradedYet: 'Pas encore noté', notGradedDesc: 'Cet outil est dans notre file d\'attente de tests. Revenez bientôt pour un test complet.',
       relatedArticles: 'Articles liés', backToTools: '← Retour aux outils',
@@ -598,6 +602,7 @@ export const translations: Record<Locale, Translations> = {
       title: 'Directorio de herramientas IA', subtitle: 'Cada herramienta IA, probada y calificada con puntuaciones transparentes.',
       allTools: 'Todas las herramientas', graded: 'Calificadas', notYetGraded: 'Aún no calificadas',
       visitSite: 'Visitar sitio web', readReview: 'Leer reseña completa', viewTool: 'Ver herramienta',
+      affiliateDisclosure: 'Enlace de afiliado: podemos recibir una comisión sin coste adicional para ti.',
       grade: 'Calificación', pricing: 'Precio', category: 'Categoría', highlight: 'Punto fuerte',
       scores: 'Puntuaciones del test', notGradedYet: 'Aún no calificada', notGradedDesc: 'Esta herramienta está en nuestra cola de pruebas. Vuelve pronto para una reseña completa.',
       relatedArticles: 'Artículos relacionados', backToTools: '← Volver a herramientas',
@@ -724,6 +729,7 @@ export const translations: Record<Locale, Translations> = {
       title: 'AIツールディレクトリ', subtitle: 'すべてのAIツール、透明なスコアでテスト・評価済み。',
       allTools: 'すべてのツール', graded: '評価済み', notYetGraded: '未評価',
       visitSite: 'サイトを訪問', readReview: '詳細レビューを読む', viewTool: 'ツールを見る',
+      affiliateDisclosure: 'アフィリエイトリンク：追加費用なしで当サイトが手数料を受け取る場合があります。',
       grade: '評価', pricing: '料金', category: 'カテゴリー', highlight: '主な強み',
       scores: 'テストスコア', notGradedYet: '未評価', notGradedDesc: 'このツールはテスト待ちです。完全な独立レビューをお待ちください。',
       relatedArticles: '関連記事', backToTools: '← ツール一覧に戻る',
@@ -850,6 +856,7 @@ export const translations: Record<Locale, Translations> = {
       title: 'AI 도구 디렉토리', subtitle: '모든 AI 도구, 투명한 점수로 테스트 및 평가 완료.',
       allTools: '모든 도구', graded: '평가 완료', notYetGraded: '미평가',
       visitSite: '웹사이트 방문', readReview: '전체 리뷰 읽기', viewTool: '도구 보기',
+      affiliateDisclosure: '제휴 링크: 추가 비용 없이 당사가 수수료를 받을 수 있습니다.',
       grade: '등급', pricing: '가격', category: '카테고리', highlight: '주요 강점',
       scores: '테스트 점수', notGradedYet: '미평가', notGradedDesc: '이 도구는 테스트 대기 중입니다. 곧 완전한 독립 리뷰를 확인하세요.',
       relatedArticles: '관련 기사', backToTools: '← 도구 목록으로',
@@ -976,6 +983,7 @@ export const translations: Record<Locale, Translations> = {
       title: 'Diretório de ferramentas IA', subtitle: 'Cada ferramenta IA, testada e avaliada com pontuações transparentes.',
       allTools: 'Todas as ferramentas', graded: 'Avaliadas', notYetGraded: 'Ainda não avaliadas',
       visitSite: 'Visitar site', readReview: 'Ler avaliação completa', viewTool: 'Ver ferramenta',
+      affiliateDisclosure: 'Link de afiliado: podemos receber uma comissão, sem custo extra para você.',
       grade: 'Nota', pricing: 'Preço', category: 'Categoria', highlight: 'Ponto forte',
       scores: 'Pontuações do teste', notGradedYet: 'Ainda não avaliada', notGradedDesc: 'Esta ferramenta está na nossa fila de testes. Volte em breve para uma avaliação completa.',
       relatedArticles: 'Artigos relacionados', backToTools: '← Voltar às ferramentas',
@@ -1102,6 +1110,7 @@ export const translations: Record<Locale, Translations> = {
       title: 'AI Tools Gids', subtitle: 'Elke AI-tool, getest en beoordeeld met transparante scores.',
       allTools: 'Alle tools', graded: 'Beoordeeld', notYetGraded: 'Nog niet beoordeeld',
       visitSite: 'Website bezoeken', readReview: 'Volledige beoordeling lezen', viewTool: 'Tool bekijken',
+      affiliateDisclosure: 'Affiliatelink: wij kunnen een commissie ontvangen, zonder extra kosten voor jou.',
       grade: 'Cijfer', pricing: 'Prijs', category: 'Categorie', highlight: 'Sterk punt',
       scores: 'Testscores', notGradedYet: 'Nog niet beoordeeld', notGradedDesc: 'Deze tool staat in onze testwachtrij. Kom snel terug voor een volledige beoordeling.',
       relatedArticles: 'Gerelateerde artikelen', backToTools: '← Terug naar alle tools',
@@ -1228,6 +1237,7 @@ export const translations: Record<Locale, Translations> = {
       title: 'Directory strumenti IA', subtitle: 'Ogni strumento IA, testato e valutato con punteggi trasparenti.',
       allTools: 'Tutti gli strumenti', graded: 'Valutati', notYetGraded: 'Non ancora valutati',
       visitSite: 'Visita il sito', readReview: 'Leggi la recensione completa', viewTool: 'Vedi strumento',
+      affiliateDisclosure: 'Link di affiliazione: potremmo ricevere una commissione, senza costi aggiuntivi per te.',
       grade: 'Voto', pricing: 'Prezzo', category: 'Categoria', highlight: 'Punto di forza',
       scores: 'Punteggi del test', notGradedYet: 'Non ancora valutato', notGradedDesc: 'Questo strumento è nella nostra coda di test. Torna presto per una recensione completa.',
       relatedArticles: 'Articoli correlati', backToTools: '← Torna a tutti gli strumenti',
@@ -1354,6 +1364,7 @@ export const translations: Record<Locale, Translations> = {
       title: 'دليل أدوات الذكاء الاصطناعي', subtitle: 'كل أداة ذكاء اصطناعي، مُختبرة ومُقيَّمة بشفافية.',
       allTools: 'جميع الأدوات', graded: 'مُقيَّمة', notYetGraded: 'لم تُقيَّم بعد',
       visitSite: 'زيارة الموقع', readReview: 'اقرأ المراجعة الكاملة', viewTool: 'عرض الأداة',
+      affiliateDisclosure: 'رابط تابع: قد نحصل على عمولة دون أي تكلفة إضافية عليك.',
       grade: 'التقييم', pricing: 'السعر', category: 'الفئة', highlight: 'نقطة القوة',
       scores: 'درجات الاختبار', notGradedYet: 'لم تُقيَّم بعد', notGradedDesc: 'هذه الأداة في قائمة الانتظار للاختبار. عد قريبًا للاطلاع على مراجعة كاملة.',
       relatedArticles: 'مقالات ذات صلة', backToTools: '← العودة إلى جميع الأدوات',
