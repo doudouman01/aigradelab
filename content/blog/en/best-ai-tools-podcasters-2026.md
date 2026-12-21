@@ -61,7 +61,7 @@ readTime: "14 min read"
 <p><strong>Pricing:</strong> Free plan with 2 hours of recording. Standard at $15/month with 5 hours. Business at $24/month with 15 hours and all AI features. Enterprise available.</p>
 
 <h2>3. ElevenLabs — Voice Cloning and Multilingual Audio</h2>
-<p>ElevenLabs is the leading AI voice platform, and for podcasters it opens two powerful capabilities: voice cloning and multilingual dubbing. Clone your voice from a few minutes of sample audio, then use it to generate intro/outro segments, correct mistakes without re-recording, or create audio versions of show notes. The multilingual dubbing feature can translate your English podcast into Spanish, French, German, and 25+ other languages — in your own voice.</p>
+<p><a href="/en/blog/elevenlabs-review-2026">ElevenLabs</a> is the leading AI voice platform, and for podcasters it opens two powerful capabilities: voice cloning and multilingual dubbing. Clone your voice from a few minutes of sample audio, then use it to generate intro/outro segments, correct mistakes without re-recording, or create audio versions of show notes. The multilingual dubbing feature can translate your English podcast into Spanish, French, German, and 25+ other languages — in your own voice.</p>
 <h3>Why podcasters love it</h3>
 <ul>
   <li><strong>Voice cloning:</strong> Create a digital copy of your voice for intros, corrections, and bonus content.</li>

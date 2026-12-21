@@ -35,7 +35,7 @@ readTime: "15 min read"
   <div class="score-row"><span class="score-label">Integration</span><div class="score-bar-bg"><div class="score-bar-fill" style="width:78%;background:#34D399"></div></div><span class="score-value" style="color:#34D399">7.8</span></div>
   <div class="score-row"><span class="score-label">Support</span><div class="score-bar-bg"><div class="score-bar-fill" style="width:75%;background:#34D399"></div></div><span class="score-value" style="color:#34D399">7.5</span></div>
 </div>
-<p>Runway Gen-3 Alpha produces the most consistently impressive AI video available. Motion is smooth, lighting is coherent, camera movements feel natural, and the overall cinematic quality is a tier above alternatives. Text-to-video, image-to-video, and video-to-video modes all work well.</p>
+<p>Runway Gen-3 Alpha produces the most consistently impressive AI video available. Motion is smooth, lighting is coherent, camera movements feel natural, and the overall cinematic quality is a tier above alternatives. Text-to-video, image-to-video, and video-to-video modes all work well. Read our full <a href="/en/blog/runway-ml-review-2026">Runway ML review</a> for a detailed breakdown of features and pricing.</p>
 <p>Beyond generation, Runway's editing suite adds production value: background removal from video, inpainting, object removal, motion brush, and AI color grading. For YouTubers and content creators, these editing features alone justify the subscription.</p>
 <h3>Pros</h3>
 <ul>

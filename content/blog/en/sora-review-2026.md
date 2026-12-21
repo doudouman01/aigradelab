@@ -56,7 +56,7 @@ toolName: "Sora"
 <p>Sora generates video clips. That's it. No editing tools, no background removal, no inpainting, no motion brush. Runway offers a full editing suite alongside generation. If you need to edit AI-generated clips, you'll need a separate tool. Sora is a generator, not a production platform.</p>
 
 <h3>Limited Control</h3>
-<p>Compared to Runway, Sora offers less control over specific elements in the generated video. No motion brush to guide movement, no camera path control, no style reference images (yet). You write a prompt and hope for the best. For creative professionals who need predictable, controlled output, Runway provides more precision.</p>
+<p>Compared to <a href="/en/blog/runway-ml-review-2026">Runway</a>, Sora offers less control over specific elements in the generated video. No motion brush to guide movement, no camera path control, no style reference images (yet). You write a prompt and hope for the best. For creative professionals who need predictable, controlled output, Runway provides more precision.</p>
 
 <h2>Sora Pricing</h2>
 <table>
