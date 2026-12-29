@@ -34,7 +34,9 @@ Sony ist nicht das erste Unternehmen, das KI-Trainingsklauseln in seine Nutzungs
 
 Was den PlayStation-Fall bemerkenswert macht, ist die Größenordnung — über 100 Millionen aktive PlayStation-Network-Konten — und die Art der betroffenen Daten. Gaming-Plattformen sammeln ungewöhnlich detaillierte Verhaltensdaten: Spielzeit, Einkäufe, Mitspieler, Chat-Gespräche und Interaktionen mit jeder Funktion der Konsole.
 
-Für die KI-Branche ist dies ein weiteres Signal dafür, dass Trainingsdaten zur umkämpftesten Ressource werden. Unternehmen mit großen Nutzerbasen sichern sich still und leise das Recht, diese Daten für die KI-Entwicklung zu verwenden.
+Für die KI-Branche ist dies ein weiteres Signal dafür, dass Trainingsdaten zur umkämpftesten Ressource werden. Unternehmen mit großen Nutzerbasen sichern sich still und leise das Recht, diese Daten für die KI-Entwicklung zu verwenden, oft durch Datenschutz-Updates, die die meisten Nutzer nie lesen.
+
+Die Richtlinie behandelt auch die Inhaltsmoderation: Gesammelte Informationen können dazu beitragen, Technologie zu verbessern, die automatisch Inhalte und Verhalten erkennt, das gegen die Regeln verstößt.
 
 ## Was das für die KI-Tools bedeutet, die Sie nutzen
 
@@ -46,7 +48,9 @@ Bei der Bewertung von KI-Tools ist die Datenschutzrichtlinie genauso wichtig wie
 
 <h2>In Deutschland: DSGVO als Schutzschild</h2>
 
-Deutsche Spieler haben unter der DSGVO besondere Rechte. Der Europäische Datenschutzausschuss (EDPB) hat in seiner Stellungnahme 28/2024 klargestellt, dass berechtigte Interessen die Entwicklung von KI-Modellen nur nach einer Einzelfallprüfung stützen können. Deutsche Spieler können ihr Widerspruchsrecht über die PlayStation-Datenschutzkanäle ausüben. Die Datenschutzbehörden in Deutschland beobachten zunehmend, wie Technologieunternehmen KI-Trainingsklauseln in ihren Richtlinien implementieren.
+Deutsche Spieler haben unter der DSGVO besondere Rechte. Der Europäische Datenschutzausschuss (EDPB) hat in seiner Stellungnahme 28/2024 klargestellt, dass berechtigte Interessen die Entwicklung von KI-Modellen nur nach einer Einzelfallprüfung stützen können. Deutsche Spieler können ihr Widerspruchsrecht über die PlayStation-Datenschutzkanäle ausüben. Die Datenschutzbehörden in Deutschland — darunter der Bundesbeauftragte für den Datenschutz und die Informationsfreiheit (BfDI) sowie die Landesdatenschutzbeauftragten — beobachten zunehmend, wie Technologieunternehmen KI-Trainingsklauseln in ihren Richtlinien implementieren.
+
+Deutschland ist der größte Spielemarkt in Europa, was die Bedeutung dieser Datenschutzfragen für Millionen deutscher Spieler unterstreicht. Der Deutsche Spieleverband hat wiederholt darauf hingewiesen, dass Transparenz bei der Datenverarbeitung ein Grundrecht der Verbraucher ist.
 
 ## Was Sie jetzt tun können
 
@@ -56,4 +60,10 @@ Deutsche Spieler haben unter der DSGVO besondere Rechte. Der Europäische Datens
 4. **Daten überprüfen** über Sonys Datenschutz-Anforderungskanäle
 5. **Löschung beantragen** gemäß DSGVO-Rechten
 
-Bei AIGradeLab fließt der Umgang mit Nutzerdaten immer in unsere Bewertungskriterien ein. Datenschutz ist genauso wichtig wie Funktionalität.
+## Das große Bild
+
+Das PlayStation-Datenschutz-Update ist Teil eines breiteren Trends: KI-Trainingsdaten werden über Nutzungsbedingungen gesichert statt über ausdrückliche Einwilligung. Je leistungsfähiger KI-Tools werden und je stärker sie in den Alltag eingebettet sind, desto wichtiger wird die Frage, wer die Trainingsdaten kontrolliert — und wer sich davon abmelden darf.
+
+Deshalb sind unabhängige KI-Tool-Bewertungen wichtig. Wenn wir Tools bei AIGradeLab bewerten, sind Datenschutz und Datenhandhabung Teil der Bewertung. Ein Tool, das auf Ihren Daten trainiert, ohne dies klar offenzulegen, erhält eine niedrigere Bewertung als eines, das Ihnen die Kontrolle gibt.
+
+Das Sony-Update ist eine Erinnerung, die Datenschutzrichtlinien aller digitalen Dienste zu lesen, die Sie nutzen — nicht nur KI-Tools, sondern auch Gaming-Plattformen, soziale Medien und jeden Dienst, der Ihre Verhaltensdaten sammelt. In einer Welt, in der KI-Modelle immer größere Datenmengen benötigen, wird das Bewusstsein für den eigenen digitalen Fußabdruck zur Notwendigkeit.

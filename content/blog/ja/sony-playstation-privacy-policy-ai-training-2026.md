@@ -1,6 +1,6 @@
 ---
 title: "ソニーがPlayStationデータでAIトレーニングを許可 — オプトアウトなし"
-description: "ソニーがPlayStationのプライバシーポリシーを更新し、プレイヤーデータをAIトレーニングに使用。専用のオプトアウトなし。"
+description: "ソニーがPlayStationプライバシーポリシーを更新。プレイヤーデータをAI学習に使用可能に。専用オプトアウトなし。"
 category: "Lab Notes"
 categorySlug: "lab-notes"
 date: "2026-12-29"

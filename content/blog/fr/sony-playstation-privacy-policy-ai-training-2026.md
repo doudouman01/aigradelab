@@ -1,6 +1,6 @@
 ---
 title: "Sony autorise l'entraînement IA avec vos données PlayStation — sans option de refus"
-description: "Sony a mis à jour la politique de confidentialité PlayStation pour utiliser les données des joueurs dans l'IA. Pas d'opt-out dédié. Voici ce qui change."
+description: "Sony a mis à jour la politique PlayStation pour utiliser les données des joueurs dans l'IA. Pas d'opt-out dédié. Voici ce qui change."
 category: "Lab Notes"
 categorySlug: "lab-notes"
 date: "2026-12-29"

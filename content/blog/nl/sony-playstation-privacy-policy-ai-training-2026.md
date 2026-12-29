@@ -59,3 +59,11 @@ Als je een PlayStation-console bezit en je blootstelling wilt minimaliseren:
 5. **Vraag verwijdering aan** van je gegevens op basis van je AVG-rechten
 
 Bij het evalueren van AI-tools is het privacybeleid net zo belangrijk als de functies. Bij AIGradeLab houden onze beoordelingen altijd rekening met hoe elke tool omgaat met gebruikersgegevens als onderdeel van onze beoordelingscriteria.
+
+## Het grotere geheel
+
+De PlayStation-privacyupdate is onderdeel van een bredere trend: AI-trainingsgegevens worden veiliggesteld via servicevoorwaarden in plaats van via expliciete toestemming. Naarmate AI-tools krachtiger worden en dieper in het dagelijks leven worden geïntegreerd, wordt de vraag wie de trainingsgegevens controleert — en wie zich kan afmelden — steeds belangrijker.
+
+Dit is waarom onafhankelijke AI-toolbeoordelingen ertoe doen. Wanneer we tools beoordelen bij AIGradeLab, zijn privacy en gegevensverwerking onderdeel van de score. Een tool die op je gegevens traint zonder duidelijke vermelding krijgt een lagere beoordeling dan een tool die je controle geeft.
+
+De Sony-update is een herinnering om het privacybeleid te lezen van elke digitale dienst die je gebruikt — niet alleen AI-tools, maar ook gamingplatformen, sociale media en elke dienst die je gedragsgegevens verzamelt. In een wereld waarin AI-modellen steeds meer data nodig hebben, is bewustzijn van je digitale voetafdruk essentieel.

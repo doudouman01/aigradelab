@@ -26,6 +26,22 @@ La cláusula no especifica qué categorías de datos personales pueden utilizars
 
 Los jugadores pueden cambiar su PS5 a modo "Datos limitados" (Configuración → Usuarios y cuentas → Privacidad), lo que reduce los datos enviados a Sony. Sin embargo, Sony no ha confirmado si el modo Datos limitados excluye la información del entrenamiento de modelos IA.
 
+## Por qué esto importa para la IA
+
+Sony no es la primera empresa en añadir lenguaje sobre entrenamiento de IA en sus términos de servicio. Meta, Google, Adobe y otras han actualizado sus políticas para incluir cláusulas similares en los últimos años. El patrón es constante: las empresas añaden permisos amplios de entrenamiento de IA, a menudo sin especificar qué datos se ven afectados ni ofrecer una opción de exclusión dedicada.
+
+Lo que hace notable el caso PlayStation es la escala — más de 100 millones de cuentas activas en PlayStation Network — y el tipo de datos involucrados. Las plataformas de juegos recopilan datos de comportamiento extraordinariamente detallados: cuánto juegas, qué compras, con quién juegas, qué dices en el chat y cómo interactúas con cada función de la consola.
+
+Para la industria de la IA, esto es otra señal de que los datos de entrenamiento se están convirtiendo en el recurso más disputado. Las empresas con grandes bases de usuarios están asegurando discretamente el derecho a usar esos datos para el desarrollo de IA.
+
+## Qué significa esto para las herramientas de IA que usas
+
+Si usas herramientas impulsadas por IA — asistentes de escritura, generadores de imágenes, copilots de código, sintetizadores de voz — tus datos pueden estar alimentando pipelines de entrenamiento similares. La mayoría de los grandes servicios de IA incluyen alguna forma de cláusula de uso de datos en sus términos.
+
+La diferencia clave entre herramientas de IA es la transparencia: algunas te dicen claramente qué datos se usan y te dan un botón para rechazar el entrenamiento (como los controles de datos de ChatGPT o el enfoque de privacidad de Claude). Otras entierran la cláusula en una densa actualización de política de privacidad.
+
+Al evaluar herramientas de IA, la política de privacidad es tan importante como las funcionalidades.
+
 <h2>En Latinoamérica: protección de datos en evolución</h2>
 
 Los jugadores en México, Argentina, Colombia y Brasil cuentan con marcos legales de protección de datos en diferentes etapas de desarrollo. La Ley Federal de Protección de Datos Personales en México (LFPDPPP) otorga derechos ARCO (Acceso, Rectificación, Cancelación y Oposición) que los jugadores pueden ejercer ante Sony. En Brasil, la LGPD ofrece protecciones similares al RGPD europeo. Los jugadores latinoamericanos deben estar especialmente atentos a cómo las empresas de tecnología implementan cláusulas de IA en sus políticas de privacidad.
@@ -38,4 +54,10 @@ Los jugadores en México, Argentina, Colombia y Brasil cuentan con marcos legale
 4. **Revisar tus datos** a través de los canales de privacidad de Sony
 5. **Solicitar la eliminación** de tus datos según tus derechos locales
 
-En AIGradeLab, la gestión de datos de los usuarios siempre forma parte de nuestros criterios de evaluación. La privacidad importa tanto como las funcionalidades.
+## La perspectiva global
+
+La actualización de la política de privacidad de PlayStation forma parte de una tendencia más amplia: los datos de entrenamiento de IA se aseguran a través de los términos de servicio en lugar de un consentimiento explícito. A medida que las herramientas de IA se vuelven más poderosas y más integradas en la vida cotidiana, la cuestión de quién controla los datos de entrenamiento — y quién puede excluirse — será cada vez más importante.
+
+Por eso importan las evaluaciones independientes de herramientas de IA. Cuando calificamos herramientas en AIGradeLab, la privacidad y el manejo de datos son parte de la puntuación. Una herramienta que entrena con tus datos sin divulgación clara recibe una calificación más baja que una que te da control.
+
+La actualización de Sony es un recordatorio de leer las políticas de privacidad de todos los servicios digitales que usas — no solo herramientas de IA, sino también plataformas de juegos, redes sociales y cualquier servicio que recopile tus datos de comportamiento.
